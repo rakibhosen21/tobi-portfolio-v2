@@ -247,10 +247,7 @@ section.alt{background:rgba(14,14,14,.88)}
 .contact .lead{max-width:620px;margin:-24px auto 40px;font-size:15.5px}
 .contact-ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:38px}
 footer{background:var(--coal);border-top:1px solid #1c1c1c;padding:52px 0 calc(46px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));text-align:center}
-footer .line{margin:0;font-size:14.5px;color:var(--body)}
-footer .line a{color:var(--ink);text-decoration:none;font-weight:400}
-footer .line a:hover{color:var(--red-soft)}
-.foot-icons{display:flex;gap:6px;justify-content:center;margin:24px 0 18px}
+.foot-icons{display:flex;gap:6px;justify-content:center;margin:0 0 18px}
 .foot-icons a,.foot-icons button{width:44px;height:44px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:var(--muted);border:1px solid transparent;background:transparent;cursor:pointer;transition:color .18s,border-color .18s}
 .foot-icons a:hover,.foot-icons button:hover{color:var(--red-soft);border-color:#3d3d3d}
 .foot-icons svg{width:17px;height:17px}
@@ -597,28 +594,7 @@ main,footer{position:relative;z-index:1}
   </div>
 </div></section>
 
-<!-- CONTACT -->
-<section id="contact" class="contact"><div class="wrap">
-  <h2 class="sec-title">Work With <span>Me</span></h2>
-  <div class="title-line"></div>
-  <p class="lead">Knock on any app below.</p>
-  <div class="socials" id="appIcons"></div>
-  <div class="contact-ctas">
-    <a class="btn solid" href="#book-call">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
-      Book a call
-    </a>
-    <a class="btn" href="https://t.me/ox_tobiiii" target="_blank" rel="noopener">Send message</a>
-    <a class="btn" href="mailto:oxtobiiii@gmail.com?subject=Working%20with%20Tobi">Email oxtobiiii@gmail.com</a>
-  </div>
-</div></section>
 </main>
-
-<footer><div class="wrap">
-  <p class="line">Telegram : <a href="https://t.me/ox_tobiiii" target="_blank" rel="noopener">@ox_tobiiii</a> &nbsp; X : <a href="https://x.com/ox_tobiiii" target="_blank" rel="noopener">@ox_tobiiii</a></p>
-  <div class="foot-icons" id="footIcons"></div>
-  <p class="copy">© 2026 Rakib Hosen (Tobi) · Dhaka, GMT+6</p>
-</div></footer>
 
 <script>
 (function(){
@@ -638,10 +614,8 @@ main,footer{position:relative;z-index:1}
     el.href=c.href; if(c.href.indexOf("http")===0){el.target="_blank"; el.rel="noopener";}
     el.innerHTML=ICONS[c.k]; return el;
   }
-  ["heroIcons","appIcons","footIcons"].forEach(function(id){
-    var box=document.getElementById(id);
-    CONTACTS.forEach(function(c){ box.appendChild(contactEl(c)); });
-  });
+  var heroBox=document.getElementById("heroIcons");
+  if(heroBox) CONTACTS.forEach(function(c){ heroBox.appendChild(contactEl(c)); });
 
   /* My Experience: brief loading animation when it scrolls into view,
      then the entry is revealed. No JS or reduced motion shows it at once. */
