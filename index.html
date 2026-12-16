@@ -390,7 +390,6 @@ main,footer{position:relative;z-index:1}
       <p class="x-name">Tobi
         <svg viewBox="0 0 24 24" role="img" aria-label="Verified account"><path fill="#1d9bf0" d="M12 1.7l2.5 2 3.1-.5 1.1 3 3 1.1-.5 3.1 2 2.6-2 2.6.5 3.1-3 1.1-1.1 3-3.1-.5-2.5 2-2.5-2-3.1.5-1.1-3-3-1.1.5-3.1-2-2.6 2-2.6-.5-3.1 3-1.1 1.1-3 3.1.5z"/><path fill="#fff" d="m10.6 15.6-3-3 1.3-1.3 1.7 1.7 4.5-4.6 1.3 1.3z"/></svg>
       </p>
-      <p class="x-handle">@ox_tobiiii</p>
       <p class="x-bio">Content creator</p>
       <a class="x-link" href="https://t.me/ox_tobiiii" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
@@ -596,6 +595,11 @@ main,footer{position:relative;z-index:1}
 
 </main>
 
+<footer>
+  <nav class="foot-icons" id="footIcons" aria-label="Contact Tobi"></nav>
+  <p class="copy">© 2026 Tobi · Dhaka, GMT+6</p>
+</footer>
+
 <script>
 (function(){
   var ICONS={
@@ -616,6 +620,8 @@ main,footer{position:relative;z-index:1}
   }
   var heroBox=document.getElementById("heroIcons");
   if(heroBox) CONTACTS.forEach(function(c){ heroBox.appendChild(contactEl(c)); });
+  var footBox=document.getElementById("footIcons");
+  if(footBox) CONTACTS.forEach(function(c){ footBox.appendChild(contactEl(c)); });
 
   /* My Experience: brief loading animation when it scrolls into view,
      then the entry is revealed. No JS or reduced motion shows it at once. */
