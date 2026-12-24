@@ -615,6 +615,37 @@ footer{background:#080808}
   .hero-copy .avail-badge,.hero-copy .hero-label,.hero-copy h1,.hero-copy .hero-sub,.hero-copy .hero-ctas,.hero-copy .hero-numbers,.hero-copy .socials,.hero-3d{animation:none}
   .js-anim .r3d{opacity:1;transform:none;transition:none}
 }
+
+/* ===== v5: Asia labels, brighter text, colourless text animation, compact mobile hero ===== */
+:root{--ink:#ffffff;--body:#e6e6e6;--muted:#cfcfcf}
+body{color:#e6e6e6}
+p,li{color:#e6e6e6}
+.about-card p,.service-card p,.service-card li,.why-card li,.step-card p,.campaign-panel p,.rates-note,.booking-intro,.booking-head p,.booking-note,.foot-lead p,.analytics-head p,.analytics-shot figcaption,.pricing-group>p{color:#e6e6e6}
+footer .copy{color:#cfcfcf}
+.rate span,.analytics-stat span{color:#cfcfcf}
+/* text reveal: movement + fade only, no colour animation. Hidden state is JS-added only,
+   so text stays fully visible if JavaScript fails. */
+.sec-title .tw,.analytics-head h3 .tw,.booking-head h3 .tw,.foot-lead h2 .tw{color:inherit}
+.txt-anim .tw{display:inline-block;opacity:0;transform:perspective(700px) translateY(.55em) rotateX(38deg);transform-origin:50% 100%;transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s);will-change:opacity,transform}
+.txt-anim .txt-in .tw,.txt-anim .tw.txt-in{opacity:1;transform:perspective(700px) translateY(0) rotateX(0deg)}
+@media(max-width:680px){.txt-anim .tw{transition-duration:.55s}}
+@media(prefers-reduced-motion:reduce){.txt-anim .tw{opacity:1!important;transform:none!important;transition:none!important}}
+/* mobile hero: ring small behind text, no empty gap, numbers in one balanced row */
+@media(max-width:920px){
+  .hero{min-height:auto;padding:104px 20px 64px}
+  .hero-grid{position:relative;gap:0}
+  .hero-copy{position:relative;z-index:2}
+  .hero-3d{position:absolute;z-index:1;top:64px;right:-72px;width:min(300px,72vw);margin:0;opacity:.34}
+  .hero-numbers{grid-template-columns:repeat(3,minmax(0,1fr));justify-content:center;gap:10px 14px}
+  .hero-numbers span{white-space:normal;text-align:center;font-size:13px;line-height:1.55}
+  .hero-numbers .since{grid-column:auto}
+}
+@media(max-width:560px){
+  .hero{padding:96px 18px 56px}
+  .hero-3d{top:56px;right:-64px;width:min(260px,68vw);opacity:.30}
+  .hero-numbers{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 10px}
+  .hero-numbers span{font-size:12.5px}
+}
 </style>
 </head>
 <body>
@@ -653,9 +684,9 @@ footer{background:#080808}
 <section id="about"><div class="wrap">
   <p class="sec-eyebrow">Who I am</p><h2 class="sec-title">About</h2><div class="title-line"></div>
   <div class="panel about-card"><div class="about-grid"><div class="about-text">
-    <p>I'm <b>Tobi</b>, a Web3 marketer based in Dhaka, Bangladesh. Since 2021 I have worked with crypto projects on KOL partnerships, creator programs, content and community growth. I run a network of 200+ creators and manage campaigns from creator selection and briefing to posting and reporting, so projects get one reliable point of contact.</p>
+    <p>I'm <b>Tobi</b>, a Web3 marketer based in Asia. Since 2021 I have worked with crypto projects on KOL partnerships, creator programs, content and community growth. I run a network of 200+ creators and manage campaigns from creator selection and briefing to posting and reporting, so projects get one reliable point of contact.</p>
     <p class="role">Web3 Marketing · KOL Partnerships · Creator Programs · Community Growth</p>
-    <p class="tz">GMT+6 &nbsp;·&nbsp; Dhaka, Bangladesh &nbsp;·&nbsp; Available immediately</p>
+    <p class="tz">GMT+6 &nbsp;·&nbsp; Asia &nbsp;·&nbsp; Available immediately</p>
     </div>
     <aside class="why-card tilt" aria-label="Why work with me"><h3>Why work with me</h3><ul><li>200+ creators in one network, scalable to 500 to 1,000</li><li>One point of contact from brief to report</li><li>Available immediately, GMT+6</li></ul></aside>
   </div></div>
@@ -750,7 +781,7 @@ footer{background:#080808}
       <p class="sec-eyebrow">Let&rsquo;s talk</p>
       <h2 class="sec-title">Book a Call</h2><div class="title-line"></div>
       <p class="booking-intro">Planning a creator campaign, need community management, or looking for long-term marketing support? Book a call and we can talk through your project directly.</p>
-      <p>On Google Meet · Asia/Dhaka time, GMT+6</p>
+      <p>On Google Meet · Asia time, GMT+6</p>
       <p class="booking-availability"><b>Thursday, Friday &amp; Saturday only</b><span>· 12:00 PM to 12:00 AM</span></p>
     </div>
     <div class="panel booking-card">
@@ -768,7 +799,7 @@ footer{background:#080808}
           <div class="cal-days" id="calDays"></div>
         </div>
         <div>
-          <span class="booking-label">Pick a time <span>(Asia/Dhaka, GMT+6)</span></span>
+          <span class="booking-label">Pick a time <span>(Asia, GMT+6)</span></span>
           <div class="slot-grid" id="slotGrid"></div>
           <div class="booking-fields">
             <div>
@@ -815,7 +846,7 @@ footer{background:#080808}
     <a class="btn" href="#book-call">Book a call</a>
   </div>
   <nav class="foot-icons" id="footIcons" aria-label="Contact Tobi"></nav>
-  <p class="copy">© 2026 Tobi · Dhaka, GMT+6</p>
+  <p class="copy">© 2026 Tobi · Asia, GMT+6</p>
 </footer>
 <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot full size">
   <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close full-size screenshot">&times;</button>
@@ -846,13 +877,13 @@ footer{background:#080808}
 
   
 
-  /* book a call: calendar, Asia/Dhaka slots, Google Calendar request */
+  /* book a call: calendar slots (GMT+6 internally), Google Calendar request */
   var MONTHS=["January","February","March","April","May","June","July","August","September","October","November","December"];
   var DAYNAMES=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
   var SLOT_HOURS=[12,13,14,15,16,17,18,19,20,21,22,23];
   var BOOKABLE_DAYS=[4,5,6]; /* Thursday, Friday, Saturday */
   function pad(n){ return (n<10?"0":"")+n; }
-  function dhakaNow(){
+  function asiaNow(){
     try{
       var parts=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Dhaka",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(new Date());
       var o={}; parts.forEach(function(p){ o[p.type]=parseInt(p.value,10); });
@@ -862,7 +893,7 @@ footer{background:#080808}
       return {y:d.getUTCFullYear(),m:d.getUTCMonth(),d:d.getUTCDate(),hour:d.getUTCHours(),minute:d.getUTCMinutes()};
     }
   }
-  var nowD=dhakaNow();
+  var nowD=asiaNow();
   function dateKey(y,m,d){ return y+"-"+pad(m+1)+"-"+pad(d); }
   var todayKey=dateKey(nowD.y,nowD.m,nowD.d);
   function weekdayOf(y,m,d){ return new Date(Date.UTC(y,m,d)).getUTCDay(); }
@@ -929,7 +960,7 @@ footer{background:#080808}
     SLOT_HOURS.forEach(function(h){
       var b=document.createElement("button");
       b.type="button"; b.className="slot"; b.textContent=fmtTime(h);
-      b.setAttribute("aria-label",fmtTime(h)+" Asia/Dhaka");
+      b.setAttribute("aria-label",fmtTime(h)+" Asia, GMT+6");
       if(slotPast(h)) b.disabled=true;
       if(h===selHour){ b.classList.add("selected"); b.setAttribute("aria-pressed","true"); }
       b.addEventListener("click",function(){ selHour=h; renderSlots(); updateBooking(); });
@@ -953,16 +984,16 @@ footer{background:#080808}
     if(!topic) missing.push("a topic");
     if(missing.length){
       var needed=missing.length>1 ? missing.slice(0,-1).join(", ")+" and "+missing[missing.length-1] : missing[0];
-      var picked=sel ? selLabel()+(selHour!==null ? " · "+fmtTime(selHour)+" Asia/Dhaka" : "") : "";
+      var picked=sel ? selLabel()+(selHour!==null ? " · "+fmtTime(selHour)+" Asia, GMT+6" : "") : "";
       bookSummary.innerHTML=(picked ? "<b>"+picked+"</b> · " : "")+"still needed: "+needed;
       setAction(calBtn,null);
       return;
     }
     var length=parseInt(lengthEl.value,10)||30;
-    var when=selLabel()+" at "+fmtTime(selHour)+" (Asia/Dhaka, GMT+6)";
-    bookSummary.innerHTML="<b>"+selLabel()+" · "+fmtTime(selHour)+" Asia/Dhaka</b> · "+length+" minutes · Google Meet";
+    var when=selLabel()+" at "+fmtTime(selHour)+" (Asia, GMT+6)";
+    bookSummary.innerHTML="<b>"+selLabel()+" · "+fmtTime(selHour)+" Asia, GMT+6</b> · "+length+" minutes · Google Meet";
     var extra="\nName: "+name+"\nTopic: "+topic;
-    /* Dhaka is GMT+6 all year, so UTC is the picked hour minus 6 */
+    /* GMT+6 all year, so UTC is the picked hour minus 6 */
     var startMs=Date.UTC(sel.y,sel.m,sel.d,selHour-6,0,0);
     var details="Google Meet call with Tobi (@ox_tobiiii).\n\nRequested slot: "+when+", "+length+" minutes."+extra+"\n\nPlease add Google Meet to this event, or Tobi will share the Meet link after confirming.";
     setAction(calBtn,"https://calendar.google.com/calendar/render?action=TEMPLATE"
@@ -1310,6 +1341,72 @@ footer{background:#080808}
     stage.classList.add("webgl-on");
     play();
   }
+})();
+</script>
+
+<script>
+/* v5 colourless text animation: words rise with a small 3D tilt and fade in,
+   staggered line by line. No colour, gradient, shimmer or cursor effects. */
+(function(){
+  var reduced=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if(reduced) return;
+  var sel=[
+    ".sec-title",".about-text p",".why-card h3",".why-card li",
+    ".service-card h3",".service-card p",".service-card li",
+    ".analytics-head h3",".analytics-head p",".analytics-shot figcaption",
+    ".step-card h3",".step-card p",
+    ".rates > h3",".campaign-panel h3",".campaign-panel p",".rates-note",
+    ".booking-head .booking-intro",".booking-head > p:not(.booking-intro)",".booking-note",
+    ".foot-lead h2",".foot-lead p","footer .copy"
+  ].join(",");
+  var blocks=[].slice.call(document.querySelectorAll(sel)).filter(function(el){
+    return !el.closest("[hidden]") && el.textContent.trim();
+  });
+  if(!blocks.length) return;
+  document.documentElement.classList.add("txt-anim");
+  function splitWords(node){
+    [].slice.call(node.childNodes).forEach(function(child){
+      if(child.nodeType===3){
+        var frag=document.createDocumentFragment();
+        child.textContent.split(/(\s+)/).forEach(function(part){
+          if(!part) return;
+          if(/^\s+$/.test(part)){ frag.appendChild(document.createTextNode(part)); }
+          else{
+            var s=document.createElement("span");
+            s.className="tw"; s.setAttribute("aria-hidden","true"); s.textContent=part;
+            frag.appendChild(s);
+          }
+        });
+        node.replaceChild(frag,child);
+      }else if(child.nodeType===1 && child.tagName!=="BR"){
+        splitWords(child);
+      }
+    });
+  }
+  blocks.forEach(function(el){
+    el.setAttribute("aria-label",el.textContent.replace(/\s+/g," ").trim());
+    splitWords(el);
+    /* stagger by visual line: group words by offsetTop */
+    var words=[].slice.call(el.querySelectorAll(".tw"));
+    var line=-1,lastTop=null,inLine=0;
+    words.forEach(function(w){
+      var top=w.offsetTop;
+      if(lastTop===null||Math.abs(top-lastTop)>4){ line++; lastTop=top; inLine=0; }
+      var delay=Math.min(line*0.09+inLine*0.014,0.65);
+      w.style.setProperty("--d",delay.toFixed(3)+"s");
+      inLine++;
+    });
+  });
+  function show(el){ el.classList.add("txt-in"); }
+  if(!("IntersectionObserver" in window)){ blocks.forEach(show); return; }
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){ show(en.target); io.unobserve(en.target); }
+    });
+  },{threshold:0.15,rootMargin:"0px 0px -6% 0px"});
+  blocks.forEach(function(el){ io.observe(el); });
+  /* safety: never leave text hidden */
+  setTimeout(function(){ blocks.forEach(show); },6000);
 })();
 </script>
 </body>
