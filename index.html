@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <title>Tobi | Web3 Marketer &amp; KOL Campaign Manager</title>
-<meta name="description" content="Tobi is a Web3 marketer running KOL partnerships, creator programs and campaigns through a network of 200+ creators. 17.9K followers on X.">
+<meta name="description" content="Tobi is a Web3 marketer running KOL partnerships, creator programs and campaigns through a network of 200+ creators.">
 <meta property="og:title" content="Tobi | Web3 Marketer &amp; KOL Campaign Manager">
-<meta property="og:description" content="Tobi is a Web3 marketer running KOL partnerships, creator programs and campaigns through a network of 200+ creators. 17.9K followers on X.">
+<meta property="og:description" content="Tobi is a Web3 marketer running KOL partnerships, creator programs and campaigns through a network of 200+ creators.">
 <meta property="og:image" content="https://tobiweb3.xyz/assets/og-cover.jpg">
 <meta property="og:url" content="https://tobiweb3.xyz/">
 <meta property="og:type" content="website">
@@ -50,7 +50,6 @@ section.alt{background:rgba(14,14,14,.88)}
 
 /* hero: his X cover full screen, name, then his X profile card */
 .hero{overflow:clip;position:relative;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:116px 24px 116px;isolation:isolate}
-.hero-bg{position:absolute;inset:0;z-index:-2;background:url(assets/x-cover.webp) center/cover no-repeat #000}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.78) 0%,rgba(0,0,0,.62) 45%,rgba(0,0,0,.95) 100%)}
 .hero h1{margin:0;font-size:clamp(52px,8vw,80px);font-weight:600;line-height:1.05;color:#fff;letter-spacing:.01em;text-shadow:0 6px 34px rgba(0,0,0,.8)}
 
@@ -279,32 +278,10 @@ footer .copy{margin:0;font-size:13px;color:#7d7d7d}
 .hero h1{animation-delay:1.05s}.hero .x-card{animation-delay:1.18s;animation-name:hero-in-solid}.hero .socials{animation-delay:1.32s;animation-name:hero-in-solid}
 @keyframes hero-in{from{opacity:0;transform:perspective(900px) translateY(34px) rotateX(10deg)}to{opacity:1;transform:none}}
 @keyframes hero-in-solid{from{transform:perspective(900px) translateY(34px) rotateX(10deg)}to{transform:none}}
-.hero-bg{will-change:transform;transform:scale(1.08)}
 /* 3D scroll reveal (added by JS only, so content is never hidden without it) */
 .js-anim .r3d{transform:perspective(650px) translate3d(0,var(--ty,0px),var(--tz,0px)) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) scale(var(--sc,1));transform-origin:50% 50%;will-change:transform;backface-visibility:hidden}
 .js-anim .panel.r3d,.js-anim .rate.r3d,.js-anim .analytics-stat.r3d{box-shadow:0 var(--shy,24px) 55px -18px rgba(0,0,0,.95),0 0 0 1px rgba(255,34,34,var(--edge,0)),0 18px 44px -22px rgba(255,34,34,var(--edge,0))}
 section{position:relative}
-/* animated backdrop: fixed black/red grid, glow orbs and drifting particles.
-   Transform/opacity only, kept faint so text and cards stay readable. */
-.bg-fx{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:radial-gradient(120% 90% at 50% 0%,#130708 0%,#000 58%)}
-.depth-grid{position:absolute;inset:-40% -20%;background-image:linear-gradient(rgba(255,80,80,.085) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:72px 72px;transform:perspective(700px) rotateX(58deg) translateY(var(--gridy,0px)) scale(1.4);transform-origin:50% 100%;-webkit-mask-image:linear-gradient(180deg,transparent 30%,#000 82%);mask-image:linear-gradient(180deg,transparent 30%,#000 82%);animation:grid-move 16s linear infinite}
-@keyframes grid-move{from{background-position:0 0,0 0}to{background-position:0 72px,0 0}}
-.bg-fx .orb{position:absolute;border-radius:50%;will-change:transform}
-.bg-fx .o1{width:52vmax;height:52vmax;right:-18vmax;top:-20vmax;background:radial-gradient(circle,rgba(255,34,34,.18) 0%,rgba(255,34,34,.07) 38%,transparent 68%);animation:orb-a 22s ease-in-out infinite alternate}
-.bg-fx .o2{width:46vmax;height:46vmax;left:-20vmax;bottom:-22vmax;background:radial-gradient(circle,rgba(255,34,34,.15) 0%,rgba(255,34,34,.05) 40%,transparent 68%);animation:orb-b 28s ease-in-out infinite alternate}
-.bg-fx .o3{width:30vmax;height:30vmax;left:56%;top:56%;background:radial-gradient(circle,rgba(255,60,60,.10) 0%,rgba(255,34,34,.04) 42%,transparent 70%);animation:orb-a 18s ease-in-out infinite alternate-reverse}
-@keyframes orb-a{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-6vmax,5vmax,0) scale(1.13)}}
-@keyframes orb-b{from{transform:translate3d(0,0,0) scale(1.08)}to{transform:translate3d(6vmax,-5vmax,0) scale(.96)}}
-.bg-fx .particles{position:absolute;inset:-6%;will-change:transform,opacity}
-.bg-fx .p1{opacity:.5;animation:particles-a 30s ease-in-out infinite alternate;background-image:radial-gradient(circle at 8% 16%,rgba(255,95,95,.95) 0 1.6px,transparent 3.5px),radial-gradient(circle at 18% 72%,rgba(255,70,70,.8) 0 1.4px,transparent 3px),radial-gradient(circle at 27% 34%,rgba(255,120,120,.9) 0 1.5px,transparent 3.5px),radial-gradient(circle at 38% 86%,rgba(255,70,70,.85) 0 1.6px,transparent 3.5px),radial-gradient(circle at 47% 12%,rgba(255,95,95,.8) 0 1.3px,transparent 3px),radial-gradient(circle at 58% 48%,rgba(255,120,120,.9) 0 1.6px,transparent 3.5px),radial-gradient(circle at 67% 78%,rgba(255,70,70,.8) 0 1.4px,transparent 3px),radial-gradient(circle at 76% 22%,rgba(255,95,95,.95) 0 1.6px,transparent 3.5px),radial-gradient(circle at 86% 62%,rgba(255,70,70,.85) 0 1.5px,transparent 3.5px),radial-gradient(circle at 94% 38%,rgba(255,120,120,.8) 0 1.3px,transparent 3px),radial-gradient(circle at 13% 48%,rgba(255,70,70,.75) 0 1.3px,transparent 3px),radial-gradient(circle at 71% 92%,rgba(255,95,95,.8) 0 1.5px,transparent 3.5px)}
-.bg-fx .p2{opacity:.34;animation:particles-b 38s ease-in-out infinite alternate;background-image:radial-gradient(circle at 5% 84%,rgba(255,255,255,.9) 0 1.1px,transparent 2.5px),radial-gradient(circle at 15% 28%,rgba(255,160,160,.9) 0 1.1px,transparent 2.5px),radial-gradient(circle at 24% 58%,rgba(255,255,255,.8) 0 1px,transparent 2.5px),radial-gradient(circle at 34% 8%,rgba(255,160,160,.85) 0 1.1px,transparent 2.5px),radial-gradient(circle at 44% 68%,rgba(255,255,255,.8) 0 1px,transparent 2.5px),radial-gradient(circle at 54% 30%,rgba(255,160,160,.9) 0 1.1px,transparent 2.5px),radial-gradient(circle at 64% 8%,rgba(255,255,255,.85) 0 1px,transparent 2.5px),radial-gradient(circle at 73% 54%,rgba(255,160,160,.8) 0 1.1px,transparent 2.5px),radial-gradient(circle at 83% 88%,rgba(255,255,255,.9) 0 1.1px,transparent 2.5px),radial-gradient(circle at 92% 14%,rgba(255,160,160,.85) 0 1px,transparent 2.5px),radial-gradient(circle at 97% 76%,rgba(255,255,255,.8) 0 1.1px,transparent 2.5px),radial-gradient(circle at 40% 42%,rgba(255,160,160,.8) 0 1px,transparent 2.5px)}
-@keyframes particles-a{from{transform:translate3d(0,2.5%,0);opacity:.38}to{transform:translate3d(1.6%,-2.5%,0);opacity:.58}}
-@keyframes particles-b{from{transform:translate3d(1.4%,-2%,0);opacity:.42}to{transform:translate3d(-1.4%,2.2%,0);opacity:.26}}
-section.alt{background:rgba(13,13,13,.66)}
-footer{background:rgba(12,12,12,.82)}
-main,footer{position:relative;z-index:1}
-@media(max-width:680px){.bg-fx .orb{opacity:.82}.bg-fx .p1{animation-duration:36s}.bg-fx .p2{animation-duration:44s}}
-@media(prefers-reduced-motion:reduce){.depth-grid,.bg-fx .particles{display:none}.bg-fx .orb{animation:none}}
 .booking-head .booking-intro{max-width:620px;margin:0 auto;text-align:center;font-size:15.5px;line-height:1.8;color:var(--body)}
 .booking-head h3{margin-top:30px}
 .booking-intro b{color:var(--ink);font-weight:500}
@@ -570,7 +547,7 @@ body.menu-open{overflow:hidden}
 #book-call{scroll-margin-top:150px}
 .mobile-menu nav a:focus{outline:1px solid rgba(255,74,74,.55);outline-offset:3px;border-radius:8px}
 /* pause bg when tab hidden */
-body.tab-hidden .bg-fx *,body.tab-hidden .trusted .t-logo,body.tab-hidden .hero .x-card{animation-play-state:paused!important}
+body.tab-hidden .trusted .t-logo{animation-play-state:paused!important}
 @media(prefers-reduced-motion:reduce){
  .avail-dot,.trusted .t-logo{animation:none}
  .mobile-menu{transition:none;transform:none}
@@ -578,59 +555,100 @@ body.tab-hidden .bg-fx *,body.tab-hidden .trusted .t-logo,body.tab-hidden .hero 
  .steps::before{transition:none;transform:none}
  .lightbox,.lightbox img{transition:none;transform:none}
 }
+
+/* ===== v4: calm premium 3D, no colour-effect background ===== */
+body{background:#050505}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.028;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E")}
+main,footer{position:relative;z-index:1}
+section.alt{background:#0a0a0a}
+footer{background:#080808}
+.title-line{box-shadow:none}
+.hero{background:#050505}
+.hero::after{display:none}
+.hero-grid::before{display:none}
+.hero-grid{grid-template-columns:minmax(0,1.15fr) minmax(300px,.85fr)}
+.hero-3d{position:relative;width:min(480px,100%);aspect-ratio:1;margin:0 auto;pointer-events:none}
+.hero-3d canvas,.hero-3d .torus-fallback{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero-3d .torus-fallback{object-fit:contain;opacity:.96;transition:opacity .8s ease}
+.hero-3d.webgl-on .torus-fallback{opacity:0}
+.hero-numbers{grid-template-columns:repeat(3,minmax(0,auto));justify-content:start;gap:12px 34px}
+@media(max-width:1100px){.hero-numbers{grid-template-columns:repeat(3,minmax(0,auto));justify-content:start}}
+@media(max-width:920px){
+  .hero-grid{grid-template-columns:1fr;gap:8px}
+  .hero-3d{width:min(340px,82vw);margin-top:6px;opacity:.92}
+  .hero-numbers{justify-content:center}
+}
+@media(max-width:560px){
+  .hero{padding-top:96px}
+  .hero-3d{width:min(280px,78vw);opacity:.85}
+  .hero-numbers{grid-template-columns:1fr 1fr;gap:14px 12px}
+  .hero-numbers span{white-space:normal;text-align:center}
+  .hero-numbers .since{grid-column:1/-1}
+}
+/* intro: name fades in, panel lifts away, under 1.2s total */
+.intro{animation:intro-out .5s cubic-bezier(.76,0,.24,1) .62s forwards}
+.intro-inner{animation:intro-in .55s cubic-bezier(.2,.8,.2,1) both}
+.intro b{margin-top:0}
+@keyframes intro-out{to{opacity:0;visibility:hidden;transform:translateY(-100%)}}
+/* hero entrance stagger */
+.hero-copy .avail-badge,.hero-copy .hero-label,.hero-copy h1,.hero-copy .hero-sub,.hero-copy .hero-ctas,.hero-copy .hero-numbers,.hero-copy .socials,.hero-3d{animation:hero-rise .75s cubic-bezier(.2,.8,.2,1) both}
+.hero-copy .avail-badge{animation-delay:.72s}.hero-copy .hero-label{animation-delay:.8s}
+.hero-copy h1{animation-delay:.88s}.hero-copy .hero-sub{animation-delay:.97s}
+.hero-copy .hero-ctas{animation-delay:1.05s}.hero-copy .hero-numbers{animation-delay:1.13s}
+.hero-copy .socials{animation-delay:1.2s}.hero-3d{animation-delay:.95s}
+@keyframes hero-rise{from{opacity:0;transform:perspective(900px) translateY(22px) rotateX(5deg)}to{opacity:1;transform:none}}
+/* scroll reveal: subtle tilt to flat (JS-added class only) */
+.js-anim .r3d{opacity:0;transform:perspective(1000px) translateY(20px) rotateX(4deg);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:var(--rd,0s);box-shadow:var(--shadow)}
+.js-anim .r3d.inview{opacity:1;transform:perspective(1000px) translateY(0) rotateX(0deg)}
+/* card tilt: neutral shadow, no coloured glow or reflection */
+.tilt::after,.service-card::after,.case-card::after,.testi-card::after,.step-card::after{display:none}
+.js-anim .tilt.r3d.inview{transform:perspective(1000px) rotateX(var(--mrx,0deg)) rotateY(var(--mry,0deg)) translateY(var(--lift,0px));transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s ease}
+.js-anim .tilt.r3d.inview:hover{--lift:-4px;box-shadow:0 34px 64px -24px rgba(0,0,0,.95),0 8px 22px rgba(0,0,0,.6)}
+@media(hover:none){.tilt:active{transform:scale(.985)}}
+.btn:hover{box-shadow:0 14px 30px -14px rgba(0,0,0,.9)}
+.campaign-panel{border-color:#3a2323;background:linear-gradient(165deg,#171717,#101010 55%),var(--card);box-shadow:var(--shadow)}
+.campaign-panel p{max-width:620px;margin:0 auto 14px}
+.why-card{background:#0d0d0d}
+.step-num{box-shadow:0 10px 22px -10px rgba(0,0,0,.9)}
+.top-links a.active::after{box-shadow:none}
+@media(prefers-reduced-motion:reduce){
+  .hero-copy .avail-badge,.hero-copy .hero-label,.hero-copy h1,.hero-copy .hero-sub,.hero-copy .hero-ctas,.hero-copy .hero-numbers,.hero-copy .socials,.hero-3d{animation:none}
+  .js-anim .r3d{opacity:1;transform:none;transition:none}
+}
 </style>
 </head>
 <body>
-<div class="intro" aria-hidden="true"><div class="intro-inner"><img src="assets/tobi-pfp.webp" alt=""><b>TOBI</b><i></i></div></div>
+<div class="intro" aria-hidden="true"><div class="intro-inner"><b>TOBI</b><i></i></div></div>
 <header class="topbar"><div class="topbar-inner">
   <a class="brand" href="#top"><img src="assets/tobi-pfp.webp" alt=""><span>TOBI</span></a>
   <nav class="top-links" aria-label="Sections">
-    <a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#results">Results</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a>
+    <a href="#about">About</a><a href="#services">Services</a><a href="#results">Results</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a>
   </nav>
   <a class="btn solid nav-book" href="#book-call">Book a call</a>
   <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu"><span></span><span></span><span></span></button>
 </div></header>
 <div class="mobile-menu" id="mobileMenu" hidden>
   <nav aria-label="Mobile sections">
-    <a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#results">Results</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a>
+    <a href="#about">About</a><a href="#services">Services</a><a href="#results">Results</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a>
     <a class="btn solid mobile-book" href="#book-call">Book a call</a>
   </nav>
 </div>
-<div class="bg-fx" aria-hidden="true"><div class="depth-grid"></div><i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i><div class="particles p1"></div><div class="particles p2"></div></div>
 <main id="top">
 <div class="hero">
-  <div class="hero-bg" aria-hidden="true"></div>
   <div class="hero-grid">
     <div class="hero-copy">
       <p class="avail-badge"><span class="avail-dot" aria-hidden="true"></span>Available for new projects</p>
       <p class="hero-label">Web3 Marketer &amp; KOL Campaign Manager</p>
       <h1>I help Web3 projects grow with creators, content and community.</h1>
       <p class="hero-sub">KOL partnerships, creator programs and campaigns run through a network of 200+ creators. In Web3 since 2021.</p>
-      <div class="hero-ctas"><a class="btn solid" href="#book-call">Book a call</a><a class="btn" href="#work">View my work</a></div>
-      <div class="hero-numbers"><span><b data-count="200" data-suffix="+">200+</b> Creators in network</span><span><b data-count="17.9" data-decimals="1" data-suffix="K">17.9K</b> Followers on X</span><span><b data-count="3.3" data-decimals="1" data-suffix="M">3.3M</b> Impressions in 3 months</span><span class="since">Since <b data-count="2021" data-start="2000">2021</b></span></div>
+      <div class="hero-ctas"><a class="btn solid" href="#book-call">Book a call</a><a class="btn" href="#services">View services</a></div>
+      <div class="hero-numbers"><span><b data-count="200" data-suffix="+">200+</b> Creators in network</span><span><b data-count="3.3" data-decimals="1" data-suffix="M">3.3M</b> Impressions in 3 months</span><span class="since">Since <b data-count="2021" data-start="2000">2021</b></span></div>
       <div class="socials" id="heroIcons"></div>
     </div>
-    <div><div class="x-card">
-    <img class="x-cover" src="assets/x-cover.webp" alt="Tobi's X profile banner">
-    <div class="x-body">
-      <div class="x-top">
-        <img class="x-avatar" src="assets/tobi-pfp.webp" alt="Tobi, @ox_tobiiii on X">
-        <a class="x-view" href="https://x.com/ox_tobiiii" target="_blank" rel="noopener">View profile</a>
-      </div>
-      <p class="x-name">Tobi
-        <svg viewBox="0 0 24 24" role="img" aria-label="Verified account"><path fill="#1d9bf0" d="M12 1.7l2.5 2 3.1-.5 1.1 3 3 1.1-.5 3.1 2 2.6-2 2.6.5 3.1-3 1.1-1.1 3-3.1-.5-2.5 2-2.5-2-3.1.5-1.1-3-3-1.1.5-3.1-2-2.6 2-2.6-.5-3.1 3-1.1 1.1-3 3.1.5z"/><path fill="#fff" d="m10.6 15.6-3-3 1.3-1.3 1.7 1.7 4.5-4.6 1.3 1.3z"/></svg>
-      </p>
-      <p class="x-bio">Web3 Marketer &amp; KOL Campaign Manager</p>
-      <a class="x-link" href="https://t.me/ox_tobiiii" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-        t.me/ox_tobiiii
-      </a>
-      <p class="x-stats"><b>17.9K</b> Followers</p>
+    <div class="hero-3d" id="hero3d" aria-hidden="true">
+      <img class="torus-fallback" src="assets/torus-fallback.webp" alt="" width="720" height="720">
     </div>
   </div>
-  </div>
-  </div>
-</div>
 
 <section id="about"><div class="wrap">
   <p class="sec-eyebrow">Who I am</p><h2 class="sec-title">About</h2><div class="title-line"></div>
@@ -639,20 +657,21 @@ body.tab-hidden .bg-fx *,body.tab-hidden .trusted .t-logo,body.tab-hidden .hero 
     <p class="role">Web3 Marketing · KOL Partnerships · Creator Programs · Community Growth</p>
     <p class="tz">GMT+6 &nbsp;·&nbsp; Dhaka, Bangladesh &nbsp;·&nbsp; Available immediately</p>
     </div>
-    <aside class="why-card" aria-label="Why work with me"><h3>Why work with me</h3><ul><li>200+ creators in one network, scalable to 500 to 1,000</li><li>Verified X account with 17.9K followers</li><li>One point of contact from brief to report</li><li>Available immediately, GMT+6</li></ul></aside>
+    <aside class="why-card tilt" aria-label="Why work with me"><h3>Why work with me</h3><ul><li>200+ creators in one network, scalable to 500 to 1,000</li><li>One point of contact from brief to report</li><li>Available immediately, GMT+6</li></ul></aside>
   </div></div>
 </div></section>
 
 <section id="services" class="alt"><div class="wrap">
   <p class="sec-eyebrow">What I offer</p><h2 class="sec-title">Services</h2><div class="title-line"></div>
   <div class="services-grid"><article class="panel service-card tilt"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 14-5v12L3 13v-2Z"/><path d="M7 13v5a2 2 0 0 0 4 0v-3.5"/><path d="M20 9a4 4 0 0 1 0 6"/></svg></div><h3>KOL &amp; Creator Campaigns</h3><p>Plan and run creator campaigns through my 200+ creator network.</p><ul><li>Creator selection by niche, region and format</li><li>Clear briefs and timelines</li><li>Campaign coordination</li><li>Performance reporting</li></ul></article>
-<article class="panel service-card tilt"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div><h3>Sponsored Content on X</h3><p>Posts, threads, quote posts, reposts and pinned posts from my own verified account with 17.9K followers.</p><ul><li>Posts, threads and video</li><li>Project reviews</li><li>Quote posts and reposts</li></ul></article>
+<article class="panel service-card tilt"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div><h3>Sponsored Content on X</h3><p>Posts, threads, quote posts, reposts and pinned posts from my own X account.</p><ul><li>Posts, threads and video</li><li>Project reviews</li><li>Quote posts and reposts</li></ul></article>
 <article class="panel service-card tilt"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div><h3>X Spaces</h3><p>Hosting and managing X Spaces for project launches, AMAs and announcements.</p><ul><li>Space hosting</li><li>Guest coordination</li><li>Promotion before and after the Space</li></ul></article>
 <article class="panel service-card tilt"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.7-3 2.8-4.5 5.5-4.5S13.8 16 14.5 19"/><circle cx="17" cy="9" r="2.6"/><path d="M16.5 14.7c2.2.2 3.6 1.6 4.1 4.3"/></svg></div><h3>Community Management</h3><p>Discord moderation and daily community presence.</p><ul><li>Discord moderation</li><li>Daily community presence</li><li>Community engagement</li></ul></article>
 <article class="panel service-card tilt"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2.6"/><circle cx="5" cy="6" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="18" r="2.2"/><path d="m7 7.5 3.2 3M17 7.5l-3.2 3M7 16.5l3.2-3M17 16.5l-3.2-3"/></svg></div><h3>Creator Programs</h3><p>Building and managing creator programs of up to 500 to 1,000 creators.</p><ul><li>Creator onboarding</li><li>Program rules and briefs</li><li>Ongoing coordination</li></ul></article></div>
 </div></section>
 
-<section id="work"><div class="wrap">
+<!-- Work: remove the hidden attribute below to turn this section back on. -->
+<section id="work" hidden aria-hidden="true"><div class="wrap">
   <p class="sec-eyebrow">Selected work</p><h2 class="sec-title">Work</h2><div class="title-line"></div>
   <div class="trusted"><span>Trusted by</span><span class="t-logo"><img src="assets/logo-soneium.webp" alt="Soneium logo" loading="lazy">Soneium</span><span class="t-logo"><img src="assets/logo-bestchange.webp" alt="BestChange logo" loading="lazy">BestChange</span><span class="t-logo"><img src="assets/logo-vistara.webp" alt="Vistara Labs logo" loading="lazy">Vistara Labs</span></div>
   <div class="work-grid"><article class="panel case-card tilt">
@@ -709,21 +728,16 @@ body.tab-hidden .bg-fx *,body.tab-hidden .trusted .t-logo,body.tab-hidden .hero 
     <h3>Sponsored Content</h3>
     <div class="rate-grid">
       <div class="rate tilt"><b>$400</b><span>Space host</span></div>
-      <div class="rate tilt"><b>$300</b><span>Long post</span></div>
-      <div class="rate tilt"><b>$250</b><span>Sponsored post</span></div>
-      <div class="rate tilt"><b>$200</b><span>Quote post</span></div>
-      <div class="rate tilt"><b>$100-200</b><span>Repost</span></div>
+      <div class="rate tilt"><b>$250</b><span>Long post</span></div>
+      <div class="rate tilt"><b>$200</b><span>Sponsored post</span></div>
+      <div class="rate tilt"><b>$150</b><span>Quote post</span></div>
+      <div class="rate tilt"><b>$30–$100</b><span>Repost</span></div>
       <div class="rate tilt"><b>$200</b><span>Pinned, 3 days</span><small>Longer pin, higher price</small></div>
     </div>
     <div class="pricing-group panel campaign-panel tilt">
       <h3>Creator Network Campaigns</h3>
-      <p>Every creator in our network has at least 5,000 followers, with Asian, US and other regional profiles.</p>
-      <div class="campaign-prices">
-        <div class="campaign-price"><b>from $100</b><span>per post · US profiles</span></div>
-        <div class="campaign-price"><b>from $50</b><span>per post · Asian and other non-US profiles, depending on the profile</span></div>
-      </div>
-      <p>You choose the creators and the number of posts. The total budget is the sum of the selected posts.</p>
-      <p>Start small with a few posts and scale up if the results work for you.</p>
+      <p>Campaigns run through my network of 200+ creators, with Asian, US and other regional profiles.</p>
+      <p>Pricing is not fixed. We talk first about your goals, the creators and the scope, and then agree on the budget.</p>
     </div>
     <p class="rates-note">Tell me your goals and budget on Telegram, and I will suggest the right creators and plan.</p>
     <div class="rates-cta"><a class="btn solid" href="https://t.me/ox_tobiiii" target="_blank" rel="noopener">Message me on Telegram</a><a class="btn" href="#book-call">Book a call</a></div>
@@ -966,64 +980,30 @@ body.tab-hidden .bg-fx *,body.tab-hidden .trusted .t-logo,body.tab-hidden .hero 
   });
   renderCalendar(); renderSlots(); updateBooking();
 
-  /* 3D scroll, hard: deep perspective tilt, layered parallax, cards swing
-     in on both axes and settle flat at centre screen. Opacity never drops,
-     so nothing is ever hidden; tall blocks tilt less so they stay usable. */
+  /* calm scroll reveal: subtle tilt to flat, staggered within a row */
   (function(){
-    setTimeout(function(){ var i=document.querySelector(".intro"); if(i) i.remove(); },1700);
+    setTimeout(function(){ var i=document.querySelector(".intro"); if(i) i.remove(); },1250);
     if(window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     document.documentElement.classList.add("js-anim");
-    var els=[].slice.call(document.querySelectorAll(".sec-title,.title-line,.panel,.rate,.analytics-stat,.analytics-shot,.analytics-head,.exp-skeleton,.exp-loader .exp-spinner,.booking-head,.rates-cta,.rates-note,.strategy li,.contact .socials,.contact-ctas"));
-    els.forEach(function(el,i){ el.classList.add("r3d"); el._lag=((i%3)-1); });
-    var bg=document.querySelector(".hero-bg"), grid=document.querySelector(".depth-grid");
-    var heroBits=[].slice.call(document.querySelectorAll(".hero h1,.hero .x-card,.hero .socials"));
-    /* once the opening animation is done, hand the hero to scroll parallax */
-    var heroLive=false;
-    setTimeout(function(){
-      heroBits.forEach(function(el){ el.style.animation="none"; });
-      heroLive=true; onScroll();
-    },2250);
-    var ticking=false;
-    function clamp(v,a,b){ return Math.max(a,Math.min(b,v)); }
-    function onScroll(){
-      if(ticking) return; ticking=true;
-      requestAnimationFrame(function(){
-        ticking=false;
-        var y=window.scrollY||0, vh=window.innerHeight, vw=window.innerWidth;
-        if(grid) grid.style.setProperty("--gridy",((y*0.55)%72).toFixed(1)+"px");
-        if(y<vh*1.25){
-          if(bg) bg.style.transform="scale(1.18) translateY("+(y*0.38)+"px)";
-          if(heroLive){
-            var hp=clamp(y/vh,0,1);
-            heroBits.forEach(function(el,i){
-              var d=[0.34,0.16,0.05][i]||0.1;
-              el.style.transform="perspective(650px) translate3d(0,"+(y*d).toFixed(1)+"px,"+(-hp*(180-i*45)).toFixed(0)+"px) rotateX("+(hp*-16).toFixed(2)+"deg) scale("+(1-hp*0.07).toFixed(3)+")";
-            });
-          }
-        }
-        els.forEach(function(el){
-          var r=el.getBoundingClientRect();
-          if(r.bottom<-260||r.top>vh+260) return;
-          var c=clamp((r.top+r.height/2-vh/2)/vh,-0.95,0.95);
-          var a=Math.abs(c);
-          /* ease the last stretch so text is flat and readable at centre */
-          var e=a<0.14 ? a*a/0.14 : a;
-          var dir=c<0?-1:1;
-          var s=r.height>520?0.32 : r.height>320?0.58 : r.height>180?0.82 : 1;
-          var hx=clamp((r.left+r.width/2-vw/2)/vw,-0.5,0.5);
-          el.style.setProperty("--rx",(dir*e*24*s).toFixed(2)+"deg");
-          el.style.setProperty("--ry",(-hx*e*30*s).toFixed(2)+"deg");
-          el.style.setProperty("--ty",(c*58*s + el._lag*e*22*s).toFixed(1)+"px");
-          el.style.setProperty("--tz",(-e*210*s).toFixed(0)+"px");
-          el.style.setProperty("--sc",(1-e*0.075*s).toFixed(3));
-          el.style.setProperty("--shy",(24+e*46).toFixed(0)+"px");
-          el.style.setProperty("--edge",(e*0.35).toFixed(3));
-        });
+    var els=[].slice.call(document.querySelectorAll(".sec-eyebrow,.sec-title,.title-line,.panel,.rate,.analytics-stat,.analytics-shot,.analytics-head,.booking-head,.rates-cta,.rates-note,.contact-ctas"));
+    els.forEach(function(el){
+      el.classList.add("r3d");
+      var sibs=el.parentElement?[].slice.call(el.parentElement.children).filter(function(c){return c.classList&&c.classList.contains("r3d");}):[];
+      var i=sibs.indexOf(el);
+      el.style.setProperty("--rd",((i>0?Math.min(i,5):0)*0.07)+"s");
+    });
+    if(!("IntersectionObserver" in window)){ els.forEach(function(el){el.classList.add("inview");}); return; }
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add("inview"); io.unobserve(en.target); }
       });
-    }
-    window.addEventListener("scroll",onScroll,{passive:true});
-    window.addEventListener("resize",onScroll);
-    onScroll();
+    },{threshold:.12,rootMargin:"0px 0px -6% 0px"});
+    els.forEach(function(el){ io.observe(el); });
+    /* safety: never leave anything hidden */
+    setTimeout(function(){ els.forEach(function(el){
+      var r=el.getBoundingClientRect();
+      if(r.top<window.innerHeight) el.classList.add("inview");
+    }); },2600);
   })();
 })();
 </script>
@@ -1032,12 +1012,12 @@ body.tab-hidden .bg-fx *,body.tab-hidden .trusted .t-logo,body.tab-hidden .hero 
 (function(){
   if(window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   if(!window.matchMedia("(pointer: fine)").matches) return;
-  document.querySelectorAll(".service-card,.case-card,.testi-card,.step-card").forEach(function(card){
+  document.querySelectorAll(".service-card,.case-card,.testi-card,.step-card,.why-card").forEach(function(card){
     card.addEventListener("pointermove",function(e){
       var r=card.getBoundingClientRect();
       var px=(e.clientX-r.left)/r.width, py=(e.clientY-r.top)/r.height;
-      card.style.setProperty("--mry",((px-.5)*10).toFixed(2)+"deg");
-      card.style.setProperty("--mrx",((.5-py)*10).toFixed(2)+"deg");
+      card.style.setProperty("--mry",((px-.5)*5).toFixed(2)+"deg");
+      card.style.setProperty("--mrx",((.5-py)*5).toFixed(2)+"deg");
       card.style.setProperty("--gx",(px*100)+"%");
       card.style.setProperty("--gy",(py*100)+"%");
     });
@@ -1093,7 +1073,7 @@ body.tab-hidden .bg-fx *,body.tab-hidden .trusted .t-logo,body.tab-hidden .hero 
         }
       });
     },{rootMargin:"-38% 0px -55% 0px"});
-    ["about","services","work","results","pricing","contact"].forEach(function(id){
+    ["about","services","results","pricing","contact"].forEach(function(id){
       var el=document.getElementById(id); if(el) navIO.observe(el);
     });
     /* process line draw */
@@ -1191,8 +1171,8 @@ body.tab-hidden .bg-fx *,body.tab-hidden .trusted .t-logo,body.tab-hidden .hero 
     card.addEventListener("pointermove",function(e){
       var r=card.getBoundingClientRect();
       var px=(e.clientX-r.left)/r.width, py=(e.clientY-r.top)/r.height;
-      card.style.setProperty("--mry",((px-.5)*8).toFixed(2)+"deg");
-      card.style.setProperty("--mrx",((.5-py)*8).toFixed(2)+"deg");
+      card.style.setProperty("--mry",((px-.5)*4).toFixed(2)+"deg");
+      card.style.setProperty("--mrx",((.5-py)*4).toFixed(2)+"deg");
       card.style.setProperty("--gx",(px*100)+"%");
       card.style.setProperty("--gy",(py*100)+"%");
     });
@@ -1200,6 +1180,136 @@ body.tab-hidden .bg-fx *,body.tab-hidden .trusted .t-logo,body.tab-hidden .hero 
       card.style.setProperty("--mrx","0deg"); card.style.setProperty("--mry","0deg");
     });
   });
+})();
+</script>
+
+<script>
+/* v4 hero 3D: dark glass torus, lazy Three.js, static fallback otherwise */
+(function(){
+  var stage=document.getElementById("hero3d");
+  if(!stage) return;
+  var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var lowPower=(navigator.hardwareConcurrency&&navigator.hardwareConcurrency<=2)||(navigator.deviceMemory&&navigator.deviceMemory<=2);
+  function webglOK(){
+    try{ var c=document.createElement("canvas");
+      return !!(window.WebGLRenderingContext&&(c.getContext("webgl2")||c.getContext("webgl")));
+    }catch(e){ return false; }
+  }
+  if(lowPower||!webglOK()) return; /* static fallback image stays */
+  function load(){
+    import("https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js")
+      .catch(function(){ return import(new URL("assets/three.module.min.js",document.baseURI).href); })
+      .then(function(THREE){ init(THREE); })
+      .catch(function(){ /* fallback image stays */ });
+  }
+  if("requestIdleCallback" in window) requestIdleCallback(load,{timeout:2500});
+  else window.addEventListener("load",function(){ setTimeout(load,350); });
+
+  function init(THREE){
+    var renderer;
+    try{
+      renderer=new THREE.WebGLRenderer({antialias:true,alpha:true,powerPreference:"low-power"});
+    }catch(e){ return; }
+    var mobile=window.innerWidth<680;
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,mobile?1.5:1.75));
+    renderer.shadowMap.enabled=true;
+    renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+    renderer.toneMapping=THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure=1.4;
+    renderer.domElement.setAttribute("aria-hidden","true");
+    stage.appendChild(renderer.domElement);
+
+    var scene=new THREE.Scene();
+    var camera=new THREE.PerspectiveCamera(38,1,0.1,50);
+    camera.position.set(0,0.15,5.35);
+
+    var torus=new THREE.Mesh(
+      new THREE.TorusGeometry(1.18,0.44,72,180),
+      new THREE.MeshPhysicalMaterial({
+        color:0x333338, metalness:0.35, roughness:0.2,
+        clearcoat:1, clearcoatRoughness:0.12,
+        reflectivity:0.7, envMapIntensity:0.9
+      })
+    );
+    torus.castShadow=true;
+    torus.rotation.set(0.55,-0.35,0.12);
+    scene.add(torus);
+
+    var ground=new THREE.Mesh(
+      new THREE.PlaneGeometry(9,9),
+      new THREE.ShadowMaterial({opacity:0.22})
+    );
+    ground.rotation.x=-Math.PI/2; ground.position.y=-2.05; ground.receiveShadow=true;
+    scene.add(ground);
+
+    scene.add(new THREE.AmbientLight(0xffffff,0.85));
+    var key=new THREE.DirectionalLight(0xffffff,3.6);
+    key.position.set(3.5,4.5,4); key.castShadow=true;
+    key.shadow.mapSize.set(1024,1024);
+    key.shadow.radius=6; key.shadow.bias=-0.0004;
+    scene.add(key);
+    var fill=new THREE.DirectionalLight(0xdfe6ff,1.5);
+    fill.position.set(-4,1.5,3); scene.add(fill);
+    var rim=new THREE.PointLight(0xff2222,16,16,2);
+    rim.position.set(-3.2,-1.4,-2.6); scene.add(rim);
+    var front=new THREE.PointLight(0xffffff,10,18,2);
+    front.position.set(-2.4,2.2,4.5); scene.add(front);
+    var top=new THREE.PointLight(0xffffff,22,18,2);
+    top.position.set(0.5,3.6,2.4); scene.add(top);
+
+    function resize(){
+      var w=stage.clientWidth||300, h=stage.clientHeight||w;
+      renderer.setSize(w,h,false);
+      camera.aspect=w/h; camera.updateProjectionMatrix();
+    }
+    resize();
+    if("ResizeObserver" in window) new ResizeObserver(resize).observe(stage);
+    else window.addEventListener("resize",resize);
+
+    var targetRX=0,targetRY=0,curRX=0,curRY=0,scrollP=0;
+    if(window.matchMedia("(pointer: fine)").matches&&!reduced){
+      window.addEventListener("pointermove",function(e){
+        targetRY=((e.clientX/window.innerWidth)-0.5)*0.45;
+        targetRX=((e.clientY/window.innerHeight)-0.5)*0.3;
+      },{passive:true});
+    }
+    window.addEventListener("scroll",function(){
+      scrollP=Math.min(1,(window.scrollY||0)/Math.max(1,window.innerHeight));
+    },{passive:true});
+
+    var visible=true,heroVisible=true,raf=null,last=performance.now(),spin=0;
+    function frame(now){
+      raf=requestAnimationFrame(frame);
+      var dt=Math.min(0.05,(now-last)/1000); last=now;
+      spin+=dt*(Math.PI*2/25); /* one full rotation ~25s */
+      curRX+=(targetRX-curRX)*0.045;
+      curRY+=(targetRY-curRY)*0.045;
+      torus.rotation.y=-0.35+spin+curRY+scrollP*0.5;
+      torus.rotation.x=0.55+Math.sin(spin*0.6)*0.14+curRX+scrollP*0.22;
+      torus.position.y=Math.sin(now/2400)*0.07-scrollP*0.35;
+      renderer.render(scene,camera);
+    }
+    function play(){
+      if(reduced){ renderer.render(scene,camera); stage.classList.add("webgl-on"); return; }
+      if(raf===null&&visible&&heroVisible){ last=performance.now(); raf=requestAnimationFrame(frame); }
+    }
+    function pause(){
+      if(raf!==null){ cancelAnimationFrame(raf); raf=null; }
+    }
+    document.addEventListener("visibilitychange",function(){
+      visible=!document.hidden;
+      if(visible) play(); else pause();
+    });
+    if("IntersectionObserver" in window){
+      new IntersectionObserver(function(en){
+        heroVisible=en[0].isIntersecting;
+        if(heroVisible) play(); else pause();
+      },{threshold:0.02}).observe(stage);
+    }
+    renderer.render(scene,camera);
+    stage.classList.add("webgl-on");
+    play();
+  }
 })();
 </script>
 </body>
