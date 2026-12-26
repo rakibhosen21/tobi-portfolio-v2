@@ -1,1413 +1,186 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="dark">
-<title>Tobi | Web3 Marketer &amp; KOL Campaign Manager</title>
-<meta name="description" content="Tobi is a Web3 marketer running KOL partnerships, creator programs and campaigns through a network of 200+ creators.">
-<meta property="og:title" content="Tobi | Web3 Marketer &amp; KOL Campaign Manager">
-<meta property="og:description" content="Tobi is a Web3 marketer running KOL partnerships, creator programs and campaigns through a network of 200+ creators.">
-<meta property="og:image" content="https://tobiweb3.xyz/assets/og-cover.jpg">
-<meta property="og:url" content="https://tobiweb3.xyz/">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tobi | Web3 & AI Growth Marketer</title>
+<meta name="description" content="Explore Tobi's portfolio, featuring Web3 and AI marketing, creator partnerships, community growth, strategic collaborations, and campaign operations.">
+<link rel="canonical" href="https://tobiweb3.xyz/"><link rel="icon" href="favicon.ico">
+<meta property="og:title" content="Tobi | Web3 & AI Growth Marketer"><meta property="og:description" content="Web3 and AI marketing, creator partnerships, community growth and campaign operations."><meta property="og:image" content="assets/og-cover.jpg"><meta property="og:url" content="https://tobiweb3.xyz/"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Tobi","jobTitle":"Web3 & AI Growth Marketer","url":"https://tobiweb3.xyz/","sameAs":["https://x.com/ox_tobiiii","https://t.me/ox_tobiiii","https://www.linkedin.com/in/tobi-95a3b2430"]}</script>
 <style>
-:root{
-  color-scheme:dark;
-  --black:#000000; --coal:#0e0e0e; --card:#111111; --card-2:#161616;
-  --ink:#f2f2f2; --body:#c9c9c9; --muted:#a3a3a3;
-  --line:#262626; --red:#ff2222; --red-soft:#ff4a4a;
-  --shadow:0 24px 50px -22px rgba(0,0,0,.9),0 4px 14px rgba(0,0,0,.55);
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;overflow-x:clip}
-body{margin:0;background:var(--black);color:var(--body);font-family:"Poppins",system-ui,sans-serif;font-weight:300;font-size:16px;line-height:1.8;-webkit-font-smoothing:antialiased;overflow-x:clip}
-::selection{background:var(--red);color:#fff}
-a{color:inherit}
-img{max-width:100%}
-.wrap{max-width:1140px;margin:0 auto;padding:0 28px}
-section{padding:96px 0;scroll-margin-top:96px}
-section.alt{background:rgba(14,14,14,.88)}
-
-/* section headings */
-.sec-title{text-align:center;margin:0 0 18px;font-size:clamp(34px,5vw,48px);font-weight:600;color:var(--ink);line-height:1.15;letter-spacing:.005em}
-.sec-title span{color:var(--red)}
-.title-line{width:130px;height:2px;margin:0 auto 58px;background:linear-gradient(90deg,transparent,var(--red),transparent);box-shadow:0 0 14px rgba(255,34,34,.75)}
-
-/* nav */
-.topbar{position:fixed;top:0;left:0;right:0;z-index:60;background:rgba(0,0,0,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
-.topbar-inner{max-width:1140px;margin:0 auto;padding:0 28px;height:72px;display:flex;align-items:center;gap:14px}
-.brand{display:flex;align-items:center;gap:11px;text-decoration:none;margin-right:auto;color:var(--ink);font-weight:600;font-size:16px;letter-spacing:.06em}
-.brand img{width:38px;height:38px;border-radius:50%;object-fit:cover;border:1px solid #3a3a3a}
-.top-links{display:flex;gap:6px}
-.top-links a{text-decoration:none;color:var(--ink);font-size:15px;font-weight:500;padding:10px 14px;min-height:44px;display:inline-flex;align-items:center;transition:color .18s}
-.top-links a:hover{color:var(--red-soft)}
-
-/* hero: his X cover full screen, name, then his X profile card */
-.hero{overflow:clip;position:relative;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:116px 24px 116px;isolation:isolate}
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.78) 0%,rgba(0,0,0,.62) 45%,rgba(0,0,0,.95) 100%)}
-.hero h1{margin:0;font-size:clamp(52px,8vw,80px);font-weight:600;line-height:1.05;color:#fff;letter-spacing:.01em;text-shadow:0 6px 34px rgba(0,0,0,.8)}
-
-/* X profile card */
-.x-card{width:min(440px,100%);margin-top:34px;text-align:left;background:#000;border:1px solid #2f3336;border-radius:20px;overflow:hidden;box-shadow:0 30px 70px -18px rgba(0,0,0,.95),0 6px 20px rgba(0,0,0,.6);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
-.x-cover{display:block;width:100%;height:132px;object-fit:cover;background:#16181c}
-.x-body{padding:0 20px 20px}
-.x-top{display:flex;align-items:flex-start;justify-content:space-between;gap:14px}
-.x-avatar{width:88px;height:88px;margin-top:-44px;border-radius:50%;object-fit:cover;border:4px solid #000;background:#000;flex:none}
-.x-view{margin-top:14px;flex:none;display:inline-flex;align-items:center;min-height:38px;padding:7px 18px;border-radius:999px;background:#eff3f4;color:#0f1419;font-size:14.5px;font-weight:700;line-height:1.2;text-decoration:none;transition:background .18s}
-.x-view:hover{background:#d7dbdc}
-.x-name{display:flex;align-items:center;gap:5px;margin:8px 0 0;font-size:20px;font-weight:800;line-height:1.25;color:#e7e9ea}
-.x-name svg{width:19px;height:19px;flex:none}
-.x-handle{margin:1px 0 0;font-size:14.5px;line-height:1.4;color:#8b98a5}
-.x-bio{margin:12px 0 0;font-size:15px;line-height:1.5;color:#e7e9ea}
-.x-link{display:inline-flex;align-items:center;gap:5px;margin-top:8px;font-size:14.5px;line-height:1.4;color:#1d9bf0;text-decoration:none}
-.x-link:hover{text-decoration:underline}
-.x-link svg{width:15px;height:15px;color:#8b98a5;flex:none}
-.x-stats{margin:14px 0 0;font-size:14.5px;line-height:1.4;color:#8b98a5}
-.x-stats b{color:#e7e9ea;font-weight:700}
-.socials{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-.hero .socials{margin-top:34px}
-.socials a,.socials button{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:rgba(10,10,10,.72);border:1px solid #3d3d3d;color:#fff;cursor:pointer;font-family:inherit;transition:border-color .18s,color .18s,transform .18s,box-shadow .18s}
-.socials a:hover,.socials button:hover{border-color:var(--red);color:var(--red-soft);transform:translateY(-3px);box-shadow:0 12px 26px rgba(0,0,0,.6)}
-.socials svg{width:21px;height:21px}
-.scroll-cue{position:absolute;bottom:30px;left:50%;transform:translateX(-50%);text-align:center;color:#e6e6e6;font-size:11px;font-weight:400;letter-spacing:.34em;text-transform:uppercase;text-decoration:none;padding-left:.34em}
-.scroll-cue::after{content:"";display:block;width:20px;height:32px;margin:10px auto 0;border:1.5px solid rgba(255,255,255,.75);border-radius:12px;background:radial-gradient(circle at 50% 9px,#fff 2.5px,transparent 3px)}
-
-/* cards */
-.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}
-.about-card{max-width:840px;margin:0 auto;padding:46px 50px 42px}
-.about-card p{margin:0 0 18px;font-size:15.5px}
-.about-card p:last-of-type{margin-bottom:0}
-.about-card b{color:var(--ink);font-weight:500}
-.about-card .tz{color:var(--ink);font-weight:400;letter-spacing:.04em}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:38px;padding-top:34px;border-top:1px solid var(--line);text-align:center}
-.stat b{display:block;font-size:32px;font-weight:600;color:#fff;line-height:1.15}
-.stat b i{font-style:normal;color:var(--red)}
-.stat span{display:block;margin-top:6px;font-size:12.5px;line-height:1.55;color:var(--muted)}
-
-/* skills */
-.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;align-items:stretch}
-.skill-card{padding:40px 36px 36px;transition:transform .2s,border-color .2s}
-.skill-card:hover{transform:translateY(-5px);border-color:#3a3a3a}
-.skill-card h3{margin:0;font-size:20px;font-weight:600;color:var(--red);line-height:1.35}
-.skill-card h3::after{content:"";display:block;width:38px;height:2px;background:var(--red);margin-top:14px}
-.skill-card ul{list-style:none;margin:28px 0 0;padding:0}
-.skill-card li{position:relative;padding-left:24px;margin-bottom:20px;font-size:14.5px;line-height:1.75;color:var(--body)}
-.skill-card li:last-child{margin-bottom:0}
-.skill-card li::before{content:"▸";position:absolute;left:0;top:0;color:var(--red);font-size:13px}
-
-/* experience: loading state, then clean text rows */
-.exp-shell{max-width:840px;margin:0 auto}
-.exp-loader{text-align:center;padding:26px 0 6px}
-.exp-spinner{width:64px;height:64px;margin:0 auto;border-radius:50%;border:3px solid #2a2a2a;border-top-color:var(--red);animation:exp-spin .8s linear infinite}
-@keyframes exp-spin{to{transform:rotate(360deg)}}
-.exp-loading-text{margin:24px 0 0;font-size:16px;font-weight:500;color:var(--ink);letter-spacing:.03em}
-.exp-loading-text .dot{display:inline-block;color:var(--red);animation:exp-dot 1.2s ease-in-out infinite}
-.exp-loading-text .dot:nth-child(2){animation-delay:.18s}
-.exp-loading-text .dot:nth-child(3){animation-delay:.36s}
-@keyframes exp-dot{0%,100%{opacity:.2;transform:translateY(0)}50%{opacity:1;transform:translateY(-3px)}}
-.exp-progress{width:min(340px,100%);height:4px;margin:20px auto 0;border-radius:999px;background:#242424;overflow:hidden}
-.exp-progress span{display:block;height:100%;width:42%;border-radius:999px;background:var(--red);box-shadow:0 0 14px rgba(255,34,34,.8);animation:exp-bar 1.4s cubic-bezier(.45,0,.55,1) infinite}
-@keyframes exp-bar{0%{transform:translateX(-110%)}100%{transform:translateX(270%)}}
-.exp-percent{margin:10px 0 0;font-size:12.5px;font-weight:400;color:var(--muted);letter-spacing:.12em}
-.exp-skeletons{display:grid;gap:14px;margin-top:44px;text-align:left}
-.exp-skeleton{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px 32px}
-.exp-skeleton i{display:block;height:13px;border-radius:999px;background:linear-gradient(100deg,#1b1b1b 40%,#2e2e2e 50%,#1b1b1b 60%);background-size:220% 100%;animation:exp-shimmer 1.3s ease-in-out infinite}
-.exp-skeleton i:first-child{width:34%;height:17px}
-.exp-skeleton i:nth-child(2){width:22%;margin-top:14px}
-.exp-skeleton i:nth-child(3){width:86%;margin-top:20px}
-.exp-skeleton:nth-child(2) i{animation-delay:.12s}
-.exp-skeleton:nth-child(3) i{animation-delay:.24s}
-@keyframes exp-shimmer{from{background-position:130% 0}to{background-position:-90% 0}}
-.exp-list{display:grid;gap:14px}
-.exp-row{display:grid;grid-template-columns:225px 1fr;gap:10px 34px;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:28px 32px}
-.exp-row h3{margin:0;font-size:18px;font-weight:600;color:var(--ink);line-height:1.4}
-.exp-row h3 a{text-decoration:none;transition:color .18s}
-.exp-row h3 a:hover{color:var(--red-soft)}
-.exp-role{margin:5px 0 0;color:var(--red-soft);font-size:14px;font-weight:400;line-height:1.6}
-.exp-role small{display:block;color:var(--muted);font-size:12.5px;margin-top:3px}
-.exp-what{margin:0;font-size:14.5px;line-height:1.8;color:var(--body)}
-.exp-content.is-loaded .exp-row,.exp-content.is-loaded .story{animation:exp-in .55s ease both;animation-delay:var(--d,0s)}
-@keyframes exp-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-/* experience reveal: loader only while JS is loading it, so the entry
-   is still there with no JS. Fade is opacity only, keeping 3D scroll. */
-.exp-loader{display:none}
-.exp-shell.is-loading .exp-loader{display:block}
-.exp-shell.is-loading .exp-content{display:none}
-.exp-shell.is-loaded .exp-content{animation:exp-fade .5s ease both}
-@keyframes exp-fade{from{opacity:0}to{opacity:1}}
-.exp-content{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
-.exp-proof-card{padding:20px;text-align:left;min-width:0}
-.exp-proof-head{display:flex;align-items:center;gap:12px}
-.exp-proof-shot{display:block;margin-top:16px;border-radius:12px}
-.exp-proof-shot img{display:block;width:100%;height:auto;border:1px solid #2f3336;border-radius:12px;background:#000}
-.exp-proof-brand{display:flex;align-items:center;gap:12px;flex:1;min-width:0}
-.exp-proof-logo{width:46px;height:46px;border-radius:50%;object-fit:cover;border:1px solid #2f3336;background:#fff;flex:none}
-.exp-proof-brand h3{margin:0;font-size:18px;font-weight:600;color:var(--ink);line-height:1.3}
-.exp-proof-role{margin:2px 0 0;font-size:13px;font-weight:500;line-height:1.4;color:var(--red-soft)}
-.exp-proof-card .btn{flex:none;min-height:42px;padding:8px 16px;font-size:13px}
-@media(max-width:760px){
-  .exp-content{grid-template-columns:1fr;gap:16px}
-  .exp-proof-card{width:min(420px,100%);margin:0 auto}
-}
-.story{max-width:840px;margin:48px auto 0;padding:46px 50px}
-.story h3{margin:0 0 20px;font-size:18.5px;font-weight:600;color:var(--ink);line-height:1.5}
-.story p{margin:0 0 20px;font-size:15px}
-.story p:last-child{margin-bottom:0}
-.story b{color:var(--ink);font-weight:500}
-.story .closing{color:var(--ink);font-weight:500}
-
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:11px 26px;border-radius:999px;border:1px solid #3d3d3d;background:#0a0a0a;color:var(--ink);font-family:inherit;font-size:14.5px;font-weight:500;text-decoration:none;cursor:pointer;transition:border-color .18s,color .18s,transform .18s,background .18s}
-.btn:hover{border-color:var(--red);color:#fff;transform:translateY(-2px)}
-.btn.solid{background:var(--red);border-color:var(--red);color:#fff}
-.btn.solid:hover{background:#e01111}
-.btn svg{width:17px;height:17px;flex:none}
-/* 3-month X analytics proof */
-.analytics{max-width:920px;margin:0 auto}
-.analytics-head{text-align:center;margin-bottom:36px}
-.analytics-head h3{margin:0 0 8px;font-size:clamp(24px,3.4vw,30px);font-weight:600;color:var(--ink);line-height:1.25}
-.analytics-head h3 span{color:var(--red)}
-.analytics-head p{margin:0;font-size:14px;color:var(--muted)}
-.analytics-grid{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:28px;align-items:start}
-.analytics-shot{margin:0}
-.analytics-shot a{display:block;border-radius:16px}
-.analytics-shot img{display:block;width:100%;height:auto;border:1px solid #2f3336;border-radius:16px;background:#000;box-shadow:var(--shadow)}
-.analytics-shot figcaption{margin-top:12px;text-align:center;font-size:12.5px;line-height:1.6;color:var(--muted)}
-.analytics-stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.analytics-stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 20px 17px;box-shadow:var(--shadow)}
-.analytics-stat span{display:block;font-size:12.5px;font-weight:400;line-height:1.5;color:var(--muted)}
-.analytics-stat b{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 9px;margin-top:7px;font-size:26px;font-weight:600;color:#fff;line-height:1.2}
-.analytics-stat b i{font-style:normal;font-size:13px;font-weight:500;color:#3ecf7a;white-space:nowrap}
-.analytics-stat.follower b{font-size:21px}
-.rates{max-width:920px;margin:0 auto;text-align:center}
-.rates h3{margin:0 0 30px;font-size:19px;font-weight:600;color:var(--ink)}
-.rate-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.rate{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:118px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 10px 20px;box-shadow:var(--shadow)}
-.rate b{display:block;font-size:24px;font-weight:600;color:#fff;line-height:1.2}
-.rate span{display:block;margin-top:7px;font-size:12px;line-height:1.55;color:var(--muted)}
-.rate small{display:block;margin-top:4px;font-size:11.5px;line-height:1.5;color:var(--red-soft)}
-
-/* book a call: calendar + Google Meet request */
-.booking{max-width:920px;margin:0 auto;scroll-margin-top:96px}
-.booking-head{text-align:center;margin-bottom:34px}
-.booking-head h3{margin:0 0 8px;font-size:clamp(24px,3.4vw,30px);font-weight:600;color:var(--ink);line-height:1.25}
-.booking-head h3 span{color:var(--red)}
-.booking-head p{margin:0;font-size:14px;color:var(--muted)}
-.booking-card{padding:38px 40px 34px;text-align:left}
-.booking-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
-.booking-label{display:block;margin:0 0 14px;font-size:13px;font-weight:500;letter-spacing:.04em;color:var(--ink)}
-.booking-label span{color:var(--muted);font-weight:300;letter-spacing:0}
-.booking-label .req{color:var(--red-soft);font-weight:500}
-.cal-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
-.cal-head b{font-size:16px;font-weight:600;color:var(--ink);line-height:1.3}
-.cal-nav{display:flex;gap:8px}
-.cal-nav button{width:38px;height:38px;border-radius:50%;border:1px solid #3d3d3d;background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:border-color .18s,color .18s,opacity .18s}
-.cal-nav button:hover:not(:disabled){border-color:var(--red);color:var(--red-soft)}
-.cal-nav button:disabled{opacity:.3;cursor:default}
-.cal-nav svg{width:15px;height:15px}
-.cal-week,.cal-days{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
-.cal-week{margin-bottom:8px}
-.cal-week span{text-align:center;font-size:11px;font-weight:500;letter-spacing:.06em;color:var(--muted);line-height:1.4}
-.cal-day{aspect-ratio:1;min-height:38px;border:1px solid transparent;border-radius:50%;background:transparent;color:var(--body);font-family:inherit;font-size:13.5px;font-weight:400;cursor:pointer;display:grid;place-items:center;transition:border-color .15s,color .15s,background .15s}
-.cal-day:hover:not(:disabled){border-color:var(--red);color:#fff}
-.cal-day:disabled{color:#454545;cursor:default}
-.cal-day.bookable:not(:disabled){background:#171717;border-color:#333;color:var(--ink);font-weight:500}
-.cal-day.bookable:not(:disabled):hover{border-color:var(--red)}
-.cal-week .open{color:var(--red-soft)}
-.booking-availability{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:4px 8px;margin-top:16px;padding:8px 16px;border:1px solid #3a2020;border-radius:999px;background:#140b0b;color:var(--body);font-size:13px;line-height:1.6}
-.booking-availability b{color:#fff;font-weight:500}
-.cal-day.today{border-color:#3d3d3d;color:var(--ink)}
-.cal-day.bookable.selected:not(:disabled),.cal-day.selected{background:var(--red);border-color:var(--red);color:#fff;font-weight:600}
-.cal-blank{aspect-ratio:1}
-.slot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
-.slot{min-height:44px;padding:8px 4px;border:1px solid #333;border-radius:999px;background:#0a0a0a;color:var(--body);font-family:inherit;font-size:13px;font-weight:400;cursor:pointer;transition:border-color .15s,color .15s,background .15s}
-.slot:hover:not(:disabled){border-color:var(--red);color:#fff}
-.slot:disabled{opacity:.32;cursor:default}
-.slot.selected{background:var(--red);border-color:var(--red);color:#fff;font-weight:600}
-.booking-fields{display:grid;gap:16px;margin-top:26px}
-.booking-fields .booking-label{margin-bottom:8px}
-.booking-fields input,.booking-fields select{width:100%;min-height:48px;padding:10px 16px;border:1px solid #333;border-radius:12px;background:#0a0a0a;color:var(--ink);font-family:inherit;font-size:14.5px;font-weight:300;outline:none;transition:border-color .15s}
-.booking-fields input::placeholder{color:#6f6f6f}
-.booking-fields input:focus,.booking-fields select:focus{border-color:var(--red)}
-.booking-summary{margin:30px 0 0;padding-top:26px;border-top:1px solid var(--line);text-align:center;font-size:14.5px;line-height:1.7;color:var(--muted)}
-.booking-summary b{color:var(--ink);font-weight:500}
-.booking-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:20px}
-.booking-actions .btn[aria-disabled="true"]{opacity:.38;pointer-events:none}
-.booking-note{max-width:640px;margin:20px auto 0;text-align:center;font-size:12.5px;line-height:1.7;color:var(--muted)}
-
-/* strategy rows */
-.strategy{max-width:840px;margin:0 auto;padding:34px}
-.strategy ul{list-style:none;margin:0;padding:0;display:grid;gap:16px}
-.strategy li{background:#0a0a0a;border-left:3px solid var(--red);border-radius:10px;padding:22px 28px;font-size:15px;line-height:1.8;color:var(--body);transition:background .18s,transform .18s}
-.strategy li:hover{background:#12211f;transform:translateX(4px)}
-.strategy b{color:var(--ink);font-weight:500}
-
-/* contact + footer */
-.contact{text-align:center}
-.contact .lead{max-width:620px;margin:-24px auto 40px;font-size:15.5px}
-.contact-ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:38px}
-footer{background:var(--coal);border-top:1px solid #1c1c1c;padding:52px 0 calc(46px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));text-align:center}
-.foot-icons{display:flex;gap:6px;justify-content:center;margin:0 0 18px}
-.foot-icons a,.foot-icons button{width:44px;height:44px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:var(--muted);border:1px solid transparent;background:transparent;cursor:pointer;transition:color .18s,border-color .18s}
-.foot-icons a:hover,.foot-icons button:hover{color:var(--red-soft);border-color:#3d3d3d}
-.foot-icons svg{width:17px;height:17px}
-footer .copy{margin:0;font-size:13px;color:#7d7d7d}
-.foot-lead{max-width:620px;margin:0 auto 26px;padding:0 20px}
-.foot-lead h2{margin:0 0 10px;font-size:22px;font-weight:600;line-height:1.35;color:var(--ink)}
-.foot-lead h2 span{color:var(--red)}
-.foot-lead p{margin:0;font-size:14.5px;line-height:1.8;color:var(--body)}
-.foot-lead a{color:var(--red-soft);font-weight:500;text-decoration:none}
-.foot-lead a:hover{text-decoration:underline}
-
-
-/* opening animation */
-.intro{position:fixed;inset:0;z-index:100;background:#000;display:grid;place-items:center;animation:intro-out .55s cubic-bezier(.76,0,.24,1) .95s forwards}
-.intro-inner{text-align:center;animation:intro-in .7s cubic-bezier(.2,.8,.2,1) both}
-.intro img{width:88px;height:88px;border-radius:50%;object-fit:cover;border:2px solid var(--red);box-shadow:0 0 0 8px rgba(255,34,34,.12),0 20px 50px rgba(0,0,0,.8)}
-.intro b{display:block;margin-top:18px;color:#fff;font-size:34px;font-weight:600;letter-spacing:.32em;padding-left:.32em}
-.intro i{display:block;width:120px;height:2px;margin:16px auto 0;background:var(--red);transform-origin:left;animation:intro-line .8s cubic-bezier(.2,.8,.2,1) .1s both}
-@keyframes intro-in{from{opacity:0;transform:translateY(18px) scale(.94)}to{opacity:1;transform:none}}
-@keyframes intro-line{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-@keyframes intro-out{to{opacity:0;visibility:hidden;transform:translateY(-100%)}}
-.hero h1,.hero .x-card,.hero .socials{animation:hero-in .8s cubic-bezier(.2,.8,.2,1) both}
-.hero h1{animation-delay:1.05s}.hero .x-card{animation-delay:1.18s;animation-name:hero-in-solid}.hero .socials{animation-delay:1.32s;animation-name:hero-in-solid}
-@keyframes hero-in{from{opacity:0;transform:perspective(900px) translateY(34px) rotateX(10deg)}to{opacity:1;transform:none}}
-@keyframes hero-in-solid{from{transform:perspective(900px) translateY(34px) rotateX(10deg)}to{transform:none}}
-/* 3D scroll reveal (added by JS only, so content is never hidden without it) */
-.js-anim .r3d{transform:perspective(650px) translate3d(0,var(--ty,0px),var(--tz,0px)) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) scale(var(--sc,1));transform-origin:50% 50%;will-change:transform;backface-visibility:hidden}
-.js-anim .panel.r3d,.js-anim .rate.r3d,.js-anim .analytics-stat.r3d{box-shadow:0 var(--shy,24px) 55px -18px rgba(0,0,0,.95),0 0 0 1px rgba(255,34,34,var(--edge,0)),0 18px 44px -22px rgba(255,34,34,var(--edge,0))}
-section{position:relative}
-.booking-head .booking-intro{max-width:620px;margin:0 auto;text-align:center;font-size:15.5px;line-height:1.8;color:var(--body)}
-.booking-head h3{margin-top:30px}
-.booking-intro b{color:var(--ink);font-weight:500}
-.rates-cta{margin-top:20px}
-.rates-note{margin:30px auto 0;max-width:520px;font-size:15px;color:var(--body)}
-.about-card{text-align:center}
-.about-card .role{color:var(--red-soft);font-weight:500;font-size:15px;letter-spacing:.02em}
-
-@media(max-width:920px){
-  .skills-grid{grid-template-columns:1fr;max-width:560px;margin:0 auto}
-  .rate-grid{grid-template-columns:repeat(3,1fr)}
-  .analytics-grid{grid-template-columns:1fr;gap:30px}
-  .analytics-shot{width:min(480px,100%);margin:0 auto}
-  .analytics-stats{width:min(680px,100%);margin:0 auto}
-  .booking-grid{grid-template-columns:1fr;gap:34px}
-  .booking-cal{width:min(420px,100%);margin:0 auto}
-}
-@media(max-width:680px){
-  .wrap{padding:0 20px}
-  section{padding:82px 0}
-  .title-line{margin-bottom:44px}
-  .topbar-inner{padding:0 16px;height:64px;gap:6px}
-  .brand span{display:none}
-  .brand img{width:34px;height:34px}
-  .top-links{gap:0}
-  .top-links a{font-size:13.5px;padding:10px 8px}
-  .hero{padding:100px 20px 112px}
-  .x-card{margin-top:28px}
-  .x-cover{height:104px}
-  .x-body{padding:0 17px 18px}
-  .x-avatar{width:78px;height:78px;margin-top:-39px}
-  .x-view{margin-top:12px;padding:7px 15px;font-size:14px}
-  .socials a,.socials button{width:52px;height:52px}
-  .about-card,.story{padding:34px 26px 32px}
-  .stats{grid-template-columns:1fr 1fr;gap:30px 16px}
-  .skill-card{padding:34px 28px 30px}
-  .exp-row{grid-template-columns:1fr;gap:12px;padding:24px 24px 22px}
-  .exp-row h3{font-size:17px}
-  .exp-skeleton{padding:24px}
-  .exp-proof-card{padding:16px}
-  .exp-proof-head{gap:10px;flex-wrap:wrap}
-  .exp-proof-brand{gap:10px}
-  .exp-proof-logo{width:42px;height:42px}
-  .exp-proof-brand h3{font-size:17px}
-  .exp-proof-card .btn{min-height:40px;padding:7px 14px;font-size:12.5px}
-  .exp-proof-shot{margin-top:14px}
-  .rate-grid{grid-template-columns:1fr 1fr}
-  .analytics-head{margin-bottom:30px}
-  .analytics-stats{gap:10px}
-  .analytics-stat{padding:16px 15px 14px}
-  .analytics-stat b{font-size:21px}
-  .analytics-stat b i{font-size:11.5px}
-  .analytics-stat.follower b{font-size:17.5px}
-  .strategy{padding:20px 16px}
-  .strategy li{padding:19px 20px;font-size:14.5px}
-  .contact-ctas .btn{flex:1 1 150px;padding:11px 14px}
-  .booking{margin-top:62px}
-  .booking-card{padding:30px 20px 28px}
-  .cal-day{min-height:34px;font-size:13px}
-  .slot-grid{gap:8px}
-  .booking-actions .btn{flex:1 1 100%}
-}
-@media(prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *{transition:none!important;animation:none!important}
-  .intro{display:none}
-  .js-anim .r3d{opacity:1;transform:none}
-}
-
-/* experience rows + single proofs gallery (fixed 2026-12-18) */
-#expContent{display:grid;grid-template-columns:1fr;gap:14px;max-width:840px;margin:0 auto}
-.exp-row-card{display:flex;align-items:center;gap:14px;padding:16px 20px;text-align:left}
-.exp-row-card .exp-proof-logo{width:46px;height:46px;min-width:46px;aspect-ratio:1;border-radius:50%;object-fit:cover;display:block}
-.exp-row-card h3{margin:0;font-size:18px;line-height:1.3}
-#view-proofs-btn{margin:6px auto 22px;display:block;padding:12px 28px;border-radius:999px;background:#e11;color:#fff;border:0;cursor:pointer;font-weight:700;font-size:15px}
-#proofs-box{max-width:840px;margin:0 auto 22px;display:grid;gap:18px}
-#proofs-box[hidden]{display:none}
-#proofs-box figure{margin:0}
-#proofs-box figcaption{margin:0 0 8px;font-weight:600;color:var(--ink)}
-#proofs-box img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid #2f3336;background:#000}
-
-
-section{scroll-margin-top:96px} footer{scroll-margin-top:96px}
-.nav-book{flex:none;margin-left:10px;min-height:42px;padding:8px 20px}
-.hero{text-align:left;align-items:stretch}
-.hero-grid{width:100%;max-width:1140px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(300px,.75fr);gap:48px;align-items:center}
-.hero-label{margin:0 0 16px;color:var(--red-soft);font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
-.hero h1{font-size:clamp(36px,4.6vw,58px);line-height:1.18}
-.hero-sub{margin:22px 0 0;font-size:17px;line-height:1.8;color:#e6e6e6;max-width:620px}
-.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
-.hero-numbers{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:38px;padding-top:26px;border-top:1px solid rgba(255,255,255,.18);font-size:14.5px;color:#e6e6e6}
-.hero-numbers b{color:#fff;font-weight:600}
-.hero .x-card{width:100%;max-width:400px;margin:0 auto}
-.hero .socials{justify-content:flex-start;margin-top:30px}
-.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
-.service-card{padding:34px 32px;text-align:left}
-.service-card h3{margin:0 0 12px;font-size:19px;font-weight:600;color:var(--ink)}
-.service-card p{margin:0 0 16px;font-size:14.5px}
-.service-card ul{margin:0;padding-left:18px;font-size:14.5px;line-height:1.9}
-.trusted{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;margin:0 auto 44px}
-.trusted span{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.trusted .t-logo{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:500;font-size:15px}
-.trusted img{width:40px;height:40px;border-radius:50%;object-fit:cover;border:1px solid #2f3336;background:#fff}
-.work-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;align-items:start}
-.case-card{padding:24px;text-align:left}
-.case-head{display:flex;align-items:center;gap:12px;margin-bottom:16px}
-.case-head img{width:48px;height:48px;border-radius:50%;object-fit:cover;border:1px solid #2f3336;background:#fff;flex:none}
-.case-head h3{margin:0;font-size:19px;font-weight:600;color:var(--ink);line-height:1.3}
-.case-role{margin:2px 0 0;font-size:13.5px;font-weight:500;color:var(--red-soft)}
-.case-card h4{margin:18px 0 6px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.case-card p{margin:0;font-size:14.5px}
-.placeholder{color:#ffb3b3;font-weight:500}
-.case-proof{display:block;margin-top:18px;border-radius:12px}
-.case-proof img{display:block;width:100%;height:auto;border:1px solid #2f3336;border-radius:12px;background:#000}
-.case-card .btn{margin-top:16px;min-height:42px;padding:8px 18px;font-size:13.5px}
-.testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
-.testi-card{padding:34px 32px;text-align:left}
-.testi-card blockquote{margin:0 0 20px;font-size:15.5px;line-height:1.8;color:var(--ink)}
-.testi-card .t-name{font-weight:600;color:var(--ink)}
-.testi-card .t-role{font-size:13.5px;color:var(--muted)}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;counter-reset:step}
-.step-card{padding:32px 28px;text-align:left}
-.step-num{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--red);color:#fff;font-weight:600;font-size:17px;margin-bottom:18px}
-.step-card h3{margin:0 0 10px;font-size:17.5px;font-weight:600;color:var(--ink)}
-.step-card p{margin:0;font-size:14.5px}
-.pricing-group{margin-top:56px}
-.pricing-group h3{margin:0 0 14px;font-size:22px;font-weight:600;color:var(--ink)}
-.pricing-group>p{max-width:640px;margin:0 auto 26px;font-size:15px}
-.rates-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-.analytics{max-width:1040px}
-.contact-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:30px auto 8px;max-width:760px}
-@media(max-width:920px){.hero-grid{grid-template-columns:1fr;gap:40px}.hero{text-align:center}.hero-sub{margin-inline:auto}.hero-ctas,.hero-numbers,.hero .socials{justify-content:center}}
-@media(max-width:860px){.top-links a{padding:10px 7px;font-size:13.5px}.nav-book{padding:8px 14px}}
-@media(max-width:680px){.top-links{display:none}.nav-book{margin-left:auto}.hero{padding:104px 20px 90px}}
-/* 14. 3D animation upgrade */
-.js-anim .r3d{transform:perspective(900px) translate3d(0,var(--ty,0px),var(--tz,0px)) rotateX(calc(var(--rx,0deg) + var(--mrx,0deg))) rotateY(calc(var(--ry,0deg) + var(--mry,0deg))) scale(var(--sc,1));transition:--mrx .18s ease,--mry .18s ease}
-.service-card,.case-card,.testi-card,.step-card,.x-card{position:relative;transform-style:preserve-3d}
-.service-card::after,.case-card::after,.testi-card::after,.step-card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(420px circle at var(--gx,50%) var(--gy,50%),rgba(255,60,60,.14),transparent 65%);opacity:0;transition:opacity .25s}
-.service-card:hover::after,.case-card:hover::after,.testi-card:hover::after,.step-card:hover::after{opacity:1}
-.hero .x-card{animation:hero-in-solid .8s cubic-bezier(.2,.8,.2,1) 1.18s both,floaty 6s ease-in-out 2.4s infinite}
-@keyframes floaty{0%,100%{translate:0 0}50%{translate:0 -10px}}
-.step-num{box-shadow:0 10px 24px -8px rgba(255,34,34,.8);transform:translateZ(28px)}
-.case-proof img,.analytics-shot img{transition:transform .35s ease}
-.case-proof:hover img{transform:scale(1.015)}
-@media(max-width:680px){.hero .x-card{animation:hero-in-solid .8s cubic-bezier(.2,.8,.2,1) 1.18s both}}
-@media(prefers-reduced-motion:reduce){.hero .x-card{animation:none}}
-
-/* ===== v3 premium polish ===== */
-section[hidden]{display:none!important}
-.sec-eyebrow{text-align:center;margin:0 0 12px;color:var(--red-soft);font-size:12.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase}
-.title-line{transform-origin:center}
-/* nav active + hamburger */
-.top-links a{position:relative;border-radius:999px}
-.top-links a.active{color:#fff}
-.top-links a.active::after{content:"";position:absolute;left:14px;right:14px;bottom:6px;height:2px;border-radius:2px;background:var(--red);box-shadow:0 0 10px rgba(255,34,34,.8)}
-.menu-btn{display:none;flex:none;width:46px;height:46px;margin-left:8px;border:1px solid #3d3d3d;border-radius:12px;background:rgba(10,10,10,.8);cursor:pointer;place-items:center;padding:12px}
-.menu-btn span{display:block;width:20px;height:2px;background:#fff;border-radius:2px;transition:transform .3s ease,opacity .3s ease}
-.menu-btn span+span{margin-top:5px}
-.menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
-.menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
-.menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-.mobile-menu{position:fixed;inset:64px 0 0;z-index:59;background:rgba(0,0,0,.94);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);opacity:0;transform:perspective(900px) translateY(-14px) rotateX(4deg);transform-origin:top center;transition:opacity .35s ease,transform .35s cubic-bezier(.2,.8,.2,1);overflow-y:auto}
-.mobile-menu.open{opacity:1;transform:none}
-.mobile-menu nav{display:flex;flex-direction:column;gap:6px;max-width:520px;margin:0 auto;padding:34px 28px calc(40px + env(safe-area-inset-bottom,0px))}
-.mobile-menu nav a:not(.btn){color:var(--ink);text-decoration:none;font-size:26px;font-weight:600;line-height:1.3;padding:14px 6px;border-bottom:1px solid #1e1e1e;transition:color .18s,transform .18s}
-.mobile-menu nav a:not(.btn):hover,.mobile-menu nav a:not(.btn):focus-visible{color:var(--red-soft);transform:translateX(6px)}
-.mobile-menu .mobile-book{margin-top:26px;min-height:54px;font-size:16px}
-body.menu-open{overflow:hidden}
-@media(max-width:680px){.menu-btn{display:grid}.top-links{display:none}}
-/* hero premium */
-.hero{--px:0;--py:0}
-.hero-grid{position:relative}
-.hero-grid::before{content:"";position:absolute;inset:-12% -6%;z-index:-1;background:radial-gradient(46% 52% at 72% 42%,rgba(255,34,34,.20),transparent 70%),radial-gradient(34% 40% at 18% 20%,rgba(255,34,34,.10),transparent 70%);filter:blur(6px);pointer-events:none}
-.avail-badge{display:inline-flex;align-items:center;gap:9px;margin:0 0 20px;padding:7px 16px;border:1px solid rgba(255,255,255,.22);border-radius:999px;background:rgba(0,0,0,.5);backdrop-filter:blur(8px);color:#eafff1;font-size:13px;font-weight:500;line-height:1.4}
-.avail-dot{width:9px;height:9px;border-radius:50%;background:#3ecf7a;box-shadow:0 0 0 0 rgba(62,207,122,.55);animation:avail-pulse 2.2s ease-out infinite}
-@keyframes avail-pulse{0%{box-shadow:0 0 0 0 rgba(62,207,122,.55)}70%{box-shadow:0 0 0 10px rgba(62,207,122,0)}100%{box-shadow:0 0 0 0 rgba(62,207,122,0)}}
-.hero h1{letter-spacing:-.01em;text-wrap:balance}
-.hero-copy .avail-badge,.hero-copy .hero-label{translate:calc(var(--px)*6px) calc(var(--py)*4px)}
-.hero-copy h1{translate:calc(var(--px)*10px) calc(var(--py)*7px)}
-.hero-copy .hero-sub{translate:calc(var(--px)*14px) calc(var(--py)*10px)}
-.hero-copy .hero-ctas{translate:calc(var(--px)*18px) calc(var(--py)*12px)}
-.hero-copy .hero-numbers{translate:calc(var(--px)*22px) calc(var(--py)*14px)}
-.hero .x-card{translate:calc(var(--px)*-16px) calc(var(--py)*-12px);background:rgba(5,5,5,.74);backdrop-filter:blur(16px) saturate(1.25);-webkit-backdrop-filter:blur(16px) saturate(1.25);border:1px solid rgba(255,255,255,.20);box-shadow:0 38px 90px -24px rgba(0,0,0,.95),0 0 0 1px rgba(255,34,34,.10),0 24px 60px -30px rgba(255,34,34,.45)}
-.hero-numbers{display:grid;grid-template-columns:repeat(4,minmax(0,auto));justify-content:space-between;gap:12px 22px}
-.hero-numbers span{white-space:nowrap;font-size:13.5px}
-.hero-numbers .since{white-space:nowrap}
-@media(max-width:1100px){.hero-numbers{grid-template-columns:repeat(2,minmax(0,auto));justify-content:center}}
-@media(max-width:920px){.hero-numbers{justify-content:center}.avail-badge{margin-inline:auto}}
-@media(max-width:420px){.hero-numbers{grid-template-columns:1fr 1fr;gap:14px 10px}.hero-numbers span{white-space:normal;text-align:center}}
-/* about two-column */
-.about-card{text-align:left;padding:48px 52px}
-.about-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.85fr);gap:44px;align-items:start}
-.why-card{border:1px solid #33202a;border-radius:16px;padding:28px 28px 24px;background:linear-gradient(160deg,rgba(255,34,34,.10),rgba(255,34,34,.02) 55%),#0d0d0d}
-.why-card h3{margin:0 0 18px;font-size:17px;font-weight:600;color:var(--ink)}
-.why-card ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-.why-card li{position:relative;padding-left:26px;font-size:14.5px;line-height:1.65}
-.why-card li::before{content:"✓";position:absolute;left:0;top:0;color:var(--red-soft);font-weight:700}
-@media(max-width:860px){.about-grid{grid-template-columns:1fr;gap:32px}.about-card{padding:36px 28px}}
-/* services balanced grid + icons */
-.services-grid{grid-template-columns:repeat(6,1fr);align-items:stretch}
-.service-card{grid-column:span 2;display:flex;flex-direction:column;height:100%}
-.service-card:nth-child(4){grid-column:2/4}
-.service-card:nth-child(5){grid-column:4/6}
-.svc-icon{width:52px;height:52px;display:grid;place-items:center;border:1px solid rgba(255,34,34,.35);border-radius:14px;background:rgba(255,34,34,.08);color:var(--red-soft);margin-bottom:20px;transform:translateZ(30px)}
-.svc-icon svg{width:26px;height:26px}
-@media(max-width:980px){.services-grid{grid-template-columns:1fr 1fr}.service-card,.service-card:nth-child(4),.service-card:nth-child(5){grid-column:auto}.service-card:last-child{grid-column:1/-1;max-width:calc(50% - 10px);margin-inline:auto;width:100%}}
-@media(max-width:640px){.services-grid{grid-template-columns:1fr}.service-card:last-child{max-width:none}}
-/* trusted + work */
-.trusted{display:grid;grid-template-columns:repeat(3,1fr);align-items:center;gap:16px 24px;max-width:820px}
-.trusted>span:first-child{grid-column:1/-1;text-align:center}
-.trusted .t-logo{justify-content:center;animation:logo-float 5.5s ease-in-out infinite}
-.trusted .t-logo:nth-of-type(3){animation-delay:.7s}.trusted .t-logo:nth-of-type(4){animation-delay:1.4s}
-@keyframes logo-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
-@media(max-width:560px){.trusted{gap:12px 8px}.trusted .t-logo{flex-direction:column;gap:7px;font-size:13px;text-align:center}.trusted img{width:38px;height:38px}}
-.work-grid{grid-template-columns:repeat(3,1fr);align-items:stretch}
-.case-card{display:flex;flex-direction:column;height:100%}
-.case-role{display:inline-block;padding:3px 12px;border:1px solid rgba(255,34,34,.4);border-radius:999px;background:rgba(255,34,34,.09);font-size:12px;font-weight:600;letter-spacing:.04em}
-.case-proof{margin-top:6px;overflow:hidden}
-.case-proof img{height:228px;object-fit:cover;object-position:center}
-.case-proof img.proof-soneium{object-fit:contain;background:#050505}
-.case-proof:hover img.proof-soneium{transform:scale(1.02)}
-.case-card .btn{margin-top:auto;align-self:flex-start}
-.case-proof{margin-bottom:18px}
-@media(max-width:980px){.work-grid{grid-template-columns:1fr;max-width:560px;margin-inline:auto}.case-proof img{height:250px}}
-/* process line */
-.steps{position:relative;grid-template-columns:repeat(4,1fr)}
-.steps::before{content:"";position:absolute;z-index:2;top:53px;left:13%;right:13%;height:2px;background:linear-gradient(90deg,transparent,var(--red),transparent);opacity:.55;transform:scaleX(0);transform-origin:left center;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
-.steps.inview::before{transform:scaleX(1)}
-.step-card{position:relative;z-index:1}
-.step-num{position:relative;z-index:3}
-@media(max-width:980px){.steps{grid-template-columns:1fr 1fr}.steps::before{display:none}}
-@media(max-width:600px){.steps{grid-template-columns:1fr;padding-left:26px}.steps::before{display:block;top:24px;bottom:24px;left:10px;right:auto;width:2px;height:auto;background:linear-gradient(180deg,transparent,var(--red),transparent);transform:scaleY(0);transform-origin:top center}.steps.inview::before{transform:scaleY(1)}}
-/* campaign pricing panel */
-.campaign-panel{max-width:820px;margin:56px auto 0;padding:40px 42px 34px;text-align:center;border-color:rgba(255,34,34,.45);background:linear-gradient(165deg,rgba(255,34,34,.13),rgba(255,34,34,.03) 55%),var(--card);box-shadow:0 30px 70px -28px rgba(255,34,34,.35),var(--shadow)}
-.campaign-panel h3{font-size:24px}
-.campaign-panel>p{max-width:640px;margin:0 auto 16px}
-.campaign-prices{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:640px;margin:26px auto}
-.campaign-price{border:1px solid #3a2323;border-radius:14px;background:rgba(0,0,0,.45);padding:22px 16px}
-.campaign-price b{display:block;font-size:26px;font-weight:600;color:#fff;line-height:1.2}
-.campaign-price span{display:block;margin-top:7px;font-size:12.5px;line-height:1.6;color:var(--muted)}
-@media(max-width:600px){.campaign-panel{padding:32px 22px 26px}.campaign-prices{grid-template-columns:1fr}}
-/* tilt glare + buttons + images */
-.tilt{position:relative;transform-style:preserve-3d}
-.tilt::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(420px circle at var(--gx,50%) var(--gy,50%),rgba(255,60,60,.14),transparent 65%);opacity:0;transition:opacity .25s}
-.tilt:hover::after{opacity:1}
-@media(hover:none){.tilt:active{transform:scale(.985)}}
-.btn{transition:border-color .2s,color .2s,transform .2s,background .2s,box-shadow .2s}
-.btn:hover{box-shadow:0 14px 34px -12px rgba(255,34,34,.55)}
-.btn:active{transform:translateY(0) scale(.97)}
-.case-proof img,.analytics-shot img{transition:transform .4s cubic-bezier(.2,.8,.2,1)}
-.analytics-shot a{overflow:hidden}
-.analytics-shot a:hover img{transform:scale(1.02)}
-/* intro curtain 3d exit */
-@keyframes intro-out{to{opacity:0;visibility:hidden;transform:perspective(900px) translateY(-100%) rotateX(7deg) scale(.98)}}
-/* lightbox */
-.lightbox{position:fixed;inset:0;z-index:90;display:grid;place-items:center;padding:28px;background:rgba(0,0,0,.92);backdrop-filter:blur(10px);opacity:0;transition:opacity .3s ease}
-.lightbox[hidden]{display:none}
-.lightbox.open{opacity:1}
-.lightbox img{max-width:min(1100px,100%);max-height:88svh;width:auto;height:auto;border-radius:14px;border:1px solid #333;box-shadow:0 40px 100px rgba(0,0,0,.9);transform:perspective(900px) scale(.92) rotateX(4deg);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
-.lightbox.open img{transform:none}
-.lightbox-close{position:absolute;top:18px;right:18px;width:48px;height:48px;border-radius:50%;border:1px solid #444;background:rgba(10,10,10,.85);color:#fff;font-size:28px;line-height:1;cursor:pointer}
-.lightbox-close:hover{border-color:var(--red);color:var(--red-soft)}
-#book-call{scroll-margin-top:150px}
-.mobile-menu nav a:focus{outline:1px solid rgba(255,74,74,.55);outline-offset:3px;border-radius:8px}
-/* pause bg when tab hidden */
-body.tab-hidden .trusted .t-logo{animation-play-state:paused!important}
-@media(prefers-reduced-motion:reduce){
- .avail-dot,.trusted .t-logo{animation:none}
- .mobile-menu{transition:none;transform:none}
- .hero-copy .avail-badge,.hero-copy .hero-label,.hero-copy h1,.hero-copy .hero-sub,.hero-copy .hero-ctas,.hero-copy .hero-numbers,.hero .x-card{translate:none}
- .steps::before{transition:none;transform:none}
- .lightbox,.lightbox img{transition:none;transform:none}
-}
-
-/* ===== v4: calm premium 3D, no colour-effect background ===== */
-body{background:#050505}
-body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.028;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E")}
-main,footer{position:relative;z-index:1}
-section.alt{background:#0a0a0a}
-footer{background:#080808}
-.title-line{box-shadow:none}
-.hero{background:#050505}
-.hero::after{display:none}
-.hero-grid::before{display:none}
-.hero-grid{grid-template-columns:minmax(0,1.15fr) minmax(300px,.85fr)}
-.hero-3d{position:relative;width:min(480px,100%);aspect-ratio:1;margin:0 auto;pointer-events:none}
-.hero-3d canvas,.hero-3d .torus-fallback{position:absolute;inset:0;width:100%;height:100%;display:block}
-.hero-3d .torus-fallback{object-fit:contain;opacity:.96;transition:opacity .8s ease}
-.hero-3d.webgl-on .torus-fallback{opacity:0}
-.hero-numbers{grid-template-columns:repeat(3,minmax(0,auto));justify-content:start;gap:12px 34px}
-@media(max-width:1100px){.hero-numbers{grid-template-columns:repeat(3,minmax(0,auto));justify-content:start}}
-@media(max-width:920px){
-  .hero-grid{grid-template-columns:1fr;gap:8px}
-  .hero-3d{width:min(340px,82vw);margin-top:6px;opacity:.92}
-  .hero-numbers{justify-content:center}
-}
-@media(max-width:560px){
-  .hero{padding-top:96px}
-  .hero-3d{width:min(280px,78vw);opacity:.85}
-  .hero-numbers{grid-template-columns:1fr 1fr;gap:14px 12px}
-  .hero-numbers span{white-space:normal;text-align:center}
-  .hero-numbers .since{grid-column:1/-1}
-}
-/* intro: name fades in, panel lifts away, under 1.2s total */
-.intro{animation:intro-out .5s cubic-bezier(.76,0,.24,1) .62s forwards}
-.intro-inner{animation:intro-in .55s cubic-bezier(.2,.8,.2,1) both}
-.intro b{margin-top:0}
-@keyframes intro-out{to{opacity:0;visibility:hidden;transform:translateY(-100%)}}
-/* hero entrance stagger */
-.hero-copy .avail-badge,.hero-copy .hero-label,.hero-copy h1,.hero-copy .hero-sub,.hero-copy .hero-ctas,.hero-copy .hero-numbers,.hero-copy .socials,.hero-3d{animation:hero-rise .75s cubic-bezier(.2,.8,.2,1) both}
-.hero-copy .avail-badge{animation-delay:.72s}.hero-copy .hero-label{animation-delay:.8s}
-.hero-copy h1{animation-delay:.88s}.hero-copy .hero-sub{animation-delay:.97s}
-.hero-copy .hero-ctas{animation-delay:1.05s}.hero-copy .hero-numbers{animation-delay:1.13s}
-.hero-copy .socials{animation-delay:1.2s}.hero-3d{animation-delay:.95s}
-@keyframes hero-rise{from{opacity:0;transform:perspective(900px) translateY(22px) rotateX(5deg)}to{opacity:1;transform:none}}
-/* scroll reveal: subtle tilt to flat (JS-added class only) */
-.js-anim .r3d{opacity:0;transform:perspective(1000px) translateY(20px) rotateX(4deg);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:var(--rd,0s);box-shadow:var(--shadow)}
-.js-anim .r3d.inview{opacity:1;transform:perspective(1000px) translateY(0) rotateX(0deg)}
-/* card tilt: neutral shadow, no coloured glow or reflection */
-.tilt::after,.service-card::after,.case-card::after,.testi-card::after,.step-card::after{display:none}
-.js-anim .tilt.r3d.inview{transform:perspective(1000px) rotateX(var(--mrx,0deg)) rotateY(var(--mry,0deg)) translateY(var(--lift,0px));transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s ease}
-.js-anim .tilt.r3d.inview:hover{--lift:-4px;box-shadow:0 34px 64px -24px rgba(0,0,0,.95),0 8px 22px rgba(0,0,0,.6)}
-@media(hover:none){.tilt:active{transform:scale(.985)}}
-.btn:hover{box-shadow:0 14px 30px -14px rgba(0,0,0,.9)}
-.campaign-panel{border-color:#3a2323;background:linear-gradient(165deg,#171717,#101010 55%),var(--card);box-shadow:var(--shadow)}
-.campaign-panel p{max-width:620px;margin:0 auto 14px}
-.why-card{background:#0d0d0d}
-.step-num{box-shadow:0 10px 22px -10px rgba(0,0,0,.9)}
-.top-links a.active::after{box-shadow:none}
-@media(prefers-reduced-motion:reduce){
-  .hero-copy .avail-badge,.hero-copy .hero-label,.hero-copy h1,.hero-copy .hero-sub,.hero-copy .hero-ctas,.hero-copy .hero-numbers,.hero-copy .socials,.hero-3d{animation:none}
-  .js-anim .r3d{opacity:1;transform:none;transition:none}
-}
-
-/* ===== v5: Asia labels, brighter text, colourless text animation, compact mobile hero ===== */
-:root{--ink:#ffffff;--body:#e6e6e6;--muted:#cfcfcf}
-body{color:#e6e6e6}
-p,li{color:#e6e6e6}
-.about-card p,.service-card p,.service-card li,.why-card li,.step-card p,.campaign-panel p,.rates-note,.booking-intro,.booking-head p,.booking-note,.foot-lead p,.analytics-head p,.analytics-shot figcaption,.pricing-group>p{color:#e6e6e6}
-footer .copy{color:#cfcfcf}
-.rate span,.analytics-stat span{color:#cfcfcf}
-/* text reveal: movement + fade only, no colour animation. Hidden state is JS-added only,
-   so text stays fully visible if JavaScript fails. */
-.sec-title .tw,.analytics-head h3 .tw,.booking-head h3 .tw,.foot-lead h2 .tw{color:inherit}
-.txt-anim .tw{display:inline-block;opacity:0;transform:perspective(700px) translateY(.55em) rotateX(38deg);transform-origin:50% 100%;transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s);will-change:opacity,transform}
-.txt-anim .txt-in .tw,.txt-anim .tw.txt-in{opacity:1;transform:perspective(700px) translateY(0) rotateX(0deg)}
-@media(max-width:680px){.txt-anim .tw{transition-duration:.55s}}
-@media(prefers-reduced-motion:reduce){.txt-anim .tw{opacity:1!important;transform:none!important;transition:none!important}}
-/* mobile hero: ring small behind text, no empty gap, numbers in one balanced row */
-@media(max-width:920px){
-  .hero{min-height:auto;padding:104px 20px 64px}
-  .hero-grid{position:relative;gap:0}
-  .hero-copy{position:relative;z-index:2}
-  .hero-3d{position:absolute;z-index:1;top:64px;right:-72px;width:min(300px,72vw);margin:0;opacity:.34}
-  .hero-numbers{grid-template-columns:repeat(3,minmax(0,1fr));justify-content:center;gap:10px 14px}
-  .hero-numbers span{white-space:normal;text-align:center;font-size:13px;line-height:1.55}
-  .hero-numbers .since{grid-column:auto}
-}
-@media(max-width:560px){
-  .hero{padding:96px 18px 56px}
-  .hero-3d{top:56px;right:-64px;width:min(260px,68vw);opacity:.30}
-  .hero-numbers{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 10px}
-  .hero-numbers span{font-size:12.5px}
-}
-</style>
-</head>
-<body>
-<div class="intro" aria-hidden="true"><div class="intro-inner"><b>TOBI</b><i></i></div></div>
-<header class="topbar"><div class="topbar-inner">
-  <a class="brand" href="#top"><img src="assets/tobi-pfp.webp" alt=""><span>TOBI</span></a>
-  <nav class="top-links" aria-label="Sections">
-    <a href="#about">About</a><a href="#services">Services</a><a href="#results">Results</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a>
-  </nav>
-  <a class="btn solid nav-book" href="#book-call">Book a call</a>
-  <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu"><span></span><span></span><span></span></button>
-</div></header>
-<div class="mobile-menu" id="mobileMenu" hidden>
-  <nav aria-label="Mobile sections">
-    <a href="#about">About</a><a href="#services">Services</a><a href="#results">Results</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a>
-    <a class="btn solid mobile-book" href="#book-call">Book a call</a>
-  </nav>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#080808;color:#fff;font-family:Inter,system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}:focus-visible{outline:2px solid #FF78B7;outline-offset:3px}
+.wrap{max-width:1180px;margin:auto;padding:0 22px}section{padding:96px 0;scroll-margin-top:90px}
+header{position:fixed;inset:0 0 auto;z-index:50;background:rgba(8,8,8,.72);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.09)}
+nav{display:flex;align-items:center;justify-content:space-between;height:72px}.logo{font-size:28px;font-weight:900;letter-spacing:-.04em}.logo span{color:#FF3434}
+.links{display:flex;gap:28px;color:#A1A1AA;font-size:14px;font-weight:600}.links a{position:relative;padding:6px 0}.links a:after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:linear-gradient(90deg,#FF3434,#FF78B7);transition:.3s}.links a:hover:after,.links a.active:after{width:100%}.links a.active{color:#fff}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:700;border:1px solid rgba(255,255,255,.14);transition:.25s}.btn:hover{transform:translateY(-2px)}.primary{background:linear-gradient(135deg,#FF3434,#FF78B7);border:0;color:#fff}.ghost{background:#151515}
+.burger{display:none;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
+.hero{padding:168px 0 70px;position:relative}.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(600px 320px at 82% 22%,rgba(255,52,52,.16),transparent 65%),radial-gradient(500px 300px at 8% 80%,rgba(255,120,183,.10),transparent 65%);pointer-events:none}
+.grid2{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center;position:relative}
+.eyebrow{letter-spacing:.22em;font-size:12px;font-weight:800;color:#FF78B7;text-transform:uppercase}
+h1{font-size:clamp(42px,6vw,76px);line-height:.98;letter-spacing:-.045em;margin:18px 0}h2{font-size:clamp(34px,4.5vw,56px);line-height:1.05;letter-spacing:-.04em;margin:14px 0 16px}h3{margin:0 0 10px}
+.lead{color:#c9c9cf;font-size:18px;max-width:620px}.muted{color:#A1A1AA}
+.avail{display:inline-flex;gap:9px;align-items:center;background:#101010;border:1px solid rgba(255,255,255,.09);padding:8px 14px;border-radius:999px;font-size:13px;color:#d8d8de;margin:22px 0}.dot{width:9px;height:9px;border-radius:50%;background:#4ade80;animation:pulse 2s infinite}@keyframes pulse{70%{box-shadow:0 0 0 9px transparent}}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:8px}.socials{display:flex;gap:18px;margin-top:28px;color:#A1A1AA;font-weight:600;font-size:14px;flex-wrap:wrap}.socials a:hover{color:#fff}
+.visual{position:relative;min-height:480px;border:1px solid rgba(255,255,255,.09);border-radius:32px;background:linear-gradient(160deg,#151515,#0c0c0c);overflow:hidden;display:grid;place-items:center}
+.visual img.pfp{width:230px;height:230px;object-fit:cover;border-radius:50%;border:3px solid rgba(255,255,255,.15);position:relative;z-index:2;animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-14px)}}
+.ring{position:absolute;border:1px solid rgba(255,120,183,.28);border-radius:50%;animation:spin 26s linear infinite}.r1{width:360px;height:360px}.r2{width:470px;height:470px;border-style:dashed;animation-direction:reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.node{position:absolute;width:12px;height:12px;border-radius:50%;background:#FF3434;box-shadow:0 0 22px #FF3434;z-index:2}.chip{position:absolute;z-index:3;background:rgba(21,21,21,.88);border:1px solid rgba(255,255,255,.12);padding:9px 14px;border-radius:999px;font-size:13px;font-weight:700;animation:float 7s ease-in-out infinite}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px;position:relative}
+.card{background:#151515;border:1px solid rgba(255,255,255,.09);border-radius:24px;padding:26px;transition:.3s}.card:hover{transform:translateY(-5px);border-color:rgba(255,120,183,.35)}
+.metric b{font-size:38px;letter-spacing:-.03em;display:block}.metric span{color:#A1A1AA;font-size:13px}
+.alt{background:#101010;border-block:1px solid rgba(255,255,255,.07)}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}
+.icon{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:24px;background:linear-gradient(135deg,rgba(255,52,52,.22),rgba(255,120,183,.18));margin-bottom:18px}
+.card ul{margin:14px 0 0;padding:0;list-style:none;color:#A1A1AA}.card li{padding:5px 0}.card li:before{content:"→ ";color:#FF78B7;font-weight:800}
+.timeline{display:grid;gap:14px}.time{display:flex;gap:18px;background:#151515;border:1px solid rgba(255,255,255,.09);border-radius:18px;padding:18px}.time b{color:#FF78B7;white-space:nowrap}
+.proj img.logoimg{height:54px;width:54px;object-fit:contain;border-radius:14px;background:#fff;padding:6px}
+.proj img.proof,.proofimg{width:100%;height:220px;object-fit:cover;object-position:top;border-radius:16px;margin-top:18px;border:1px solid rgba(255,255,255,.1)}
+.tag{display:inline-block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#FF78B7;font-weight:800;margin:14px 0 6px}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:38px}.step b.num{font-size:13px;color:#FF78B7;letter-spacing:.2em}
+.eco{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.eco span{border:1px solid rgba(255,255,255,.12);background:#151515;padding:11px 18px;border-radius:999px;font-weight:600}.eco small{color:#A1A1AA}
+.network{text-align:center}.netviz{height:300px;position:relative;margin:34px auto;max-width:760px}
+.center-node{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:110px;height:110px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#FF3434,#FF78B7);font-weight:900;z-index:2}
+.sat{position:absolute;width:58px;height:58px;border-radius:50%;background:#151515;border:1px solid rgba(255,120,183,.4);display:grid;place-items:center;font-size:22px;animation:float 6s ease-in-out infinite}
+.contact{text-align:center;background:radial-gradient(700px 340px at 50% 0%,rgba(255,52,52,.18),transparent 65%),#101010;border-block:1px solid rgba(255,255,255,.08)}
+footer{padding:46px 0;color:#A1A1AA}.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+.reveal{opacity:0;transform:translateY(26px);transition:.75s ease}.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){.grid2{grid-template-columns:1fr}.cards3{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.metrics{grid-template-columns:1fr 1fr}.links{position:fixed;inset:72px 0 auto;background:#0c0c0c;flex-direction:column;padding:24px;transform:translateY(-130%);transition:.35s;border-bottom:1px solid rgba(255,255,255,.1)}.links.open{transform:none}.burger{display:block}nav .btn{display:none}.visual{min-height:400px}}
+@media(max-width:560px){section{padding:68px 0}.cards3,.steps{grid-template-columns:1fr}.hero{padding-top:128px}.visual img.pfp{width:180px;height:180px}.r1{width:280px;height:280px}.r2{width:370px;height:370px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<header><div class="wrap"><nav aria-label="Main">
+<a class="logo" href="#home">TOBI<span>.</span></a>
+<div class="links" id="menu"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#experience">Experience</a><a href="#cases">Case Studies</a><a href="#network">Network</a><a href="#contact">Contact</a></div>
+<a class="btn primary" href="https://t.me/ox_tobiiii" target="_blank" rel="noopener">Let's Collaborate</a>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+<div class="grid2"><div class="reveal">
+<div class="eyebrow">Web3 × AI × Growth</div>
+<h1>Building Growth at the Intersection of Web3 &amp; AI.</h1>
+<p class="lead">I'm Tobi, a growth-focused marketer helping Web3 and AI projects expand their reach through creator partnerships, community building, content, and strategic marketing.</p>
+<div class="avail"><span class="dot"></span> Open to Opportunities &amp; Collaborations · Asia, GMT+6</div>
+<div class="cta"><a class="btn primary" href="#cases">Explore My Work</a><a class="btn ghost" href="#contact">Let's Connect</a></div>
+<div class="socials"><a href="https://x.com/ox_tobiiii" target="_blank" rel="noopener">X ↗</a><a href="https://t.me/ox_tobiiii" target="_blank" rel="noopener">Telegram ↗</a><a href="https://www.linkedin.com/in/tobi-95a3b2430" target="_blank" rel="noopener">LinkedIn ↗</a><a href="mailto:oxtobiiii@gmail.com">Email ↗</a></div>
 </div>
-<main id="top">
-<div class="hero">
-  <div class="hero-grid">
-    <div class="hero-copy">
-      <p class="avail-badge"><span class="avail-dot" aria-hidden="true"></span>Available for new projects</p>
-      <p class="hero-label">Web3 Marketer &amp; KOL Campaign Manager</p>
-      <h1>I help Web3 projects grow with creators, content and community.</h1>
-      <p class="hero-sub">KOL partnerships, creator programs and campaigns run through a network of 200+ creators. In Web3 since 2021.</p>
-      <div class="hero-ctas"><a class="btn solid" href="#book-call">Book a call</a><a class="btn" href="#services">View services</a></div>
-      <div class="hero-numbers"><span><b data-count="200" data-suffix="+">200+</b> Creators in network</span><span><b data-count="3.3" data-decimals="1" data-suffix="M">3.3M</b> Impressions in 3 months</span><span class="since">Since <b data-count="2021" data-start="2000">2021</b></span></div>
-      <div class="socials" id="heroIcons"></div>
-    </div>
-    <div class="hero-3d" id="hero3d" aria-hidden="true">
-      <img class="torus-fallback" src="assets/torus-fallback.webp" alt="" width="720" height="720">
-    </div>
-  </div>
+<div class="visual reveal" aria-hidden="true"><div class="ring r1"></div><div class="ring r2"></div>
+<img class="pfp" src="assets/tobi-pfp.webp" alt="Tobi profile artwork">
+<span class="node" style="top:16%;left:20%"></span><span class="node" style="top:24%;right:16%;background:#FF78B7"></span><span class="node" style="bottom:18%;left:26%"></span><span class="node" style="bottom:24%;right:22%;background:#FF78B7"></span>
+<span class="chip" style="top:12%;left:8%">Creator Network</span><span class="chip" style="top:16%;right:7%">AI Marketing</span><span class="chip" style="bottom:12%;left:10%">Community</span><span class="chip" style="bottom:14%;right:8%">KOL Partnerships</span>
+</div></div>
+<div class="metrics">
+<div class="card metric reveal"><b>17.9K</b><span>X Followers (verified, Dec 2026)</span></div>
+<div class="card metric reveal"><b>3.3M</b><span>X Impressions · Sep 18–Dec 16, 2026</span></div>
+<div class="card metric reveal"><b>200+</b><span>Creator Network</span></div>
+<div class="card metric reveal"><b>2021</b><span>In Web3 Since</span></div>
+</div></div></section>
 
-<section id="about"><div class="wrap">
-  <p class="sec-eyebrow">Who I am</p><h2 class="sec-title">About</h2><div class="title-line"></div>
-  <div class="panel about-card"><div class="about-grid"><div class="about-text">
-    <p>I'm <b>Tobi</b>, a Web3 marketer based in Asia. Since 2021 I have worked with crypto projects on KOL partnerships, creator programs, content and community growth. I run a network of 200+ creators and manage campaigns from creator selection and briefing to posting and reporting, so projects get one reliable point of contact.</p>
-    <p class="role">Web3 Marketing · KOL Partnerships · Creator Programs · Community Growth</p>
-    <p class="tz">GMT+6 &nbsp;·&nbsp; Asia &nbsp;·&nbsp; Available immediately</p>
-    </div>
-    <aside class="why-card tilt" aria-label="Why work with me"><h3>Why work with me</h3><ul><li>200+ creators in one network, scalable to 500 to 1,000</li><li>One point of contact from brief to report</li><li>Available immediately, GMT+6</li></ul></aside>
-  </div></div>
+<section id="about" class="alt"><div class="wrap"><div class="grid2">
+<div class="reveal"><div class="eyebrow">About</div><h2>More Than Just Marketing.</h2>
+<p class="muted">I'm Tobi, a Web3 and AI growth-focused marketer with a strong interest in creator partnerships, community building, and digital marketing.</p>
+<p class="muted">Since 2021, I've been exploring the Web3 ecosystem, connecting with communities, contributing to projects, and building relationships across different blockchain ecosystems.</p>
+<p class="muted">My focus is on helping projects connect with the right audiences through strategic creator collaborations, community initiatives, and marketing campaigns. Beyond Web3, I'm exploring the rapidly growing AI ecosystem and discovering new ways technology, creators, and marketing can work together.</p>
+<p><strong>I believe in long-term relationships, consistent execution, and creating meaningful value.</strong></p></div>
+<div class="reveal"><div class="timeline">
+<div class="time"><b>2021</b><span>Started exploring Web3.</span></div>
+<div class="time"><b>2022–2024</b><span>Continued learning, building relationships, exploring ecosystems, and participating in communities. Started creating on X in January 2024.</span></div>
+<div class="time"><b>2025–2026</b><span>Expanded into creator operations, marketing initiatives, campaign coordination, and AI-related opportunities.</span></div>
+</div></div></div></div></section>
+
+<section id="services"><div class="wrap">
+<div class="eyebrow reveal">Services</div><h2 class="reveal">What I Bring to the Table.</h2>
+<p class="lead reveal">Marketing, partnerships, and community-focused execution for emerging Web3 and AI projects.</p>
+<div class="cards3" id="serviceCards"></div></div></section>
+
+<section id="experience" class="alt"><div class="wrap">
+<div class="eyebrow reveal">Experience</div><h2 class="reveal">Projects &amp; Ecosystems I've Contributed To.</h2>
+<p class="lead reveal">Creator programs, community contributions and campaign work — labelled accurately, with no invented titles or results.</p>
+<div class="cards3">
+<article class="card proj reveal"><img class="logoimg" src="assets/logo-soneium.webp" alt="Soneium logo" loading="lazy"><div class="tag">Creator Program</div><h3>Soneium</h3><p class="muted">Headliners creator since early December 2026, creating content and working in the Soneium and Startale Group Discords.</p><img class="proof" src="assets/proof-soneium.webp" alt="Soneium creator proof" loading="lazy"></article>
+<article class="card proj reveal"><img class="logoimg" src="assets/logo-bestchange.webp" alt="BestChange logo" loading="lazy"><div class="tag">Content Campaign · Past Role</div><h3>BestChange</h3><p class="muted">Creator / Official Creator for 4 months, ended 9 November 2026. Part of a roughly 30-creator programme.</p><img class="proof" src="assets/proof-bestchange.webp" alt="BestChange creator proof" loading="lazy"></article>
+<article class="card proj reveal"><img class="logoimg" src="assets/logo-vistara.webp" alt="Vistara Labs logo" loading="lazy"><div class="tag">Space Hosting</div><h3>Vistara Labs</h3><p class="muted">Hosted an X Space with the founder in December 2026 and create content around its early community and role system.</p><img class="proof" src="assets/proof-vistara.webp" alt="Vistara Labs Space proof" loading="lazy"></article>
+</div></div></section>
+
+<section id="cases"><div class="wrap">
+<div class="eyebrow reveal">Case Studies</div><h2 class="reveal">Work That Tells a Story.</h2>
+<div class="cards3">
+<article class="card reveal"><div class="icon">🌐</div><h3>Building &amp; Coordinating a Creator Network</h3><p class="muted"><strong>Challenge:</strong> projects need the right creators, not just more posts.<br><strong>Strategy:</strong> regional targeting across Asia and global profiles.<br><strong>Execution:</strong> sourcing, outreach, communication, deliverable tracking.<br><strong>Result:</strong> a working network of 200+ creators, scalable to 500–1,000.<br><strong>Learning:</strong> relationships and clear briefs beat volume.</p></article>
+<article class="card reveal"><div class="icon">📈</div><h3>X Content &amp; Audience Growth</h3><p class="muted">Personal account results, not client campaign results.<br><strong>Execution:</strong> consistent research-led content, video posts and community interaction since January 2024.<br><strong>Result:</strong> 17.9K followers and 3.3M impressions in the Sep 18–Dec 16, 2026 period, with 211K engagements.<br><strong>Learning:</strong> consistency plus real insight compounds.</p></article>
+<article class="card reveal"><div class="icon">🤝</div><h3>Community &amp; Campaign Operations</h3><p class="muted"><strong>Challenge:</strong> quiet communities need a reason to show up.<br><strong>Execution:</strong> announcements, event and Space coordination, creator communication and campaign deliverables across Discord and X.<br><strong>Result:</strong> active creator and community initiatives for the projects above.<br><strong>Learning:</strong> early, honest participation builds trust.</p></article>
+</div></div></section>
+
+<section id="network" class="alt network"><div class="wrap">
+<div class="eyebrow reveal">Creator Network</div><h2 class="reveal">200+ Creators. One Growing Network.</h2>
+<p class="lead reveal" style="margin:auto">Connecting Web3 and AI projects with creators through collaboration, content, and coordinated campaigns.</p>
+<div class="netviz reveal" aria-hidden="true"><div class="center-node">TOBI</div>
+<span class="sat" style="left:6%;top:12%">🎨</span><span class="sat" style="right:6%;top:12%">🎙️</span><span class="sat" style="left:14%;bottom:8%">💬</span><span class="sat" style="right:14%;bottom:8%">🤖</span><span class="sat" style="left:44%;top:0">🚀</span></div>
+<div class="eco reveal" style="justify-content:center"><span>Creator Discovery</span><span>Creator Outreach</span><span>Campaign Coordination</span><span>Content Distribution</span><span>Community Collaboration</span><span>Performance Tracking</span></div>
+<p style="margin-top:34px"><a class="btn primary" href="https://t.me/ox_tobiiii" target="_blank" rel="noopener">Discuss a Creator Campaign</a></p>
 </div></section>
 
-<section id="services" class="alt"><div class="wrap">
-  <p class="sec-eyebrow">What I offer</p><h2 class="sec-title">Services</h2><div class="title-line"></div>
-  <div class="services-grid"><article class="panel service-card tilt"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 14-5v12L3 13v-2Z"/><path d="M7 13v5a2 2 0 0 0 4 0v-3.5"/><path d="M20 9a4 4 0 0 1 0 6"/></svg></div><h3>KOL &amp; Creator Campaigns</h3><p>Plan and run creator campaigns through my 200+ creator network.</p><ul><li>Creator selection by niche, region and format</li><li>Clear briefs and timelines</li><li>Campaign coordination</li><li>Performance reporting</li></ul></article>
-<article class="panel service-card tilt"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div><h3>Sponsored Content on X</h3><p>Posts, threads, quote posts, reposts and pinned posts from my own X account.</p><ul><li>Posts, threads and video</li><li>Project reviews</li><li>Quote posts and reposts</li></ul></article>
-<article class="panel service-card tilt"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div><h3>X Spaces</h3><p>Hosting and managing X Spaces for project launches, AMAs and announcements.</p><ul><li>Space hosting</li><li>Guest coordination</li><li>Promotion before and after the Space</li></ul></article>
-<article class="panel service-card tilt"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.7-3 2.8-4.5 5.5-4.5S13.8 16 14.5 19"/><circle cx="17" cy="9" r="2.6"/><path d="M16.5 14.7c2.2.2 3.6 1.6 4.1 4.3"/></svg></div><h3>Community Management</h3><p>Discord moderation and daily community presence.</p><ul><li>Discord moderation</li><li>Daily community presence</li><li>Community engagement</li></ul></article>
-<article class="panel service-card tilt"><div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2.6"/><circle cx="5" cy="6" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="18" r="2.2"/><path d="m7 7.5 3.2 3M17 7.5l-3.2 3M7 16.5l3.2-3M17 16.5l-3.2-3"/></svg></div><h3>Creator Programs</h3><p>Building and managing creator programs of up to 500 to 1,000 creators.</p><ul><li>Creator onboarding</li><li>Program rules and briefs</li><li>Ongoing coordination</li></ul></article></div>
+<section id="results"><div class="wrap">
+<div class="eyebrow reveal">Results</div><h2 class="reveal">Numbers Behind the Journey.</h2>
+<p class="lead reveal">Personal X analytics, reporting period 18 September – 16 December 2026.</p>
+<div class="metrics">
+<div class="card metric reveal"><b>3.3M</b><span>Impressions (+326%)</span></div>
+<div class="card metric reveal"><b>211K</b><span>Engagements · 6.2% rate</span></div>
+<div class="card metric reveal"><b>29.7K</b><span>Profile Visits</span></div>
+<div class="card metric reveal"><b>17.9K</b><span>Followers</span></div>
+</div>
+<img class="proofimg reveal" src="assets/analytics.webp" alt="Tobi X analytics screenshot, September to December 2026" loading="lazy" style="height:auto;max-height:560px">
 </div></section>
 
-<!-- Work: remove the hidden attribute below to turn this section back on. -->
-<section id="work" hidden aria-hidden="true"><div class="wrap">
-  <p class="sec-eyebrow">Selected work</p><h2 class="sec-title">Work</h2><div class="title-line"></div>
-  <div class="trusted"><span>Trusted by</span><span class="t-logo"><img src="assets/logo-soneium.webp" alt="Soneium logo" loading="lazy">Soneium</span><span class="t-logo"><img src="assets/logo-bestchange.webp" alt="BestChange logo" loading="lazy">BestChange</span><span class="t-logo"><img src="assets/logo-vistara.webp" alt="Vistara Labs logo" loading="lazy">Vistara Labs</span></div>
-  <div class="work-grid"><article class="panel case-card tilt">
-<div class="case-head"><img src="assets/logo-soneium.webp" alt="Soneium logo" loading="lazy"><div><h3>Soneium</h3><p class="case-role">Creator</p></div></div>
-<!-- Case-study detail fields (what I did / results) go here when real content is provided. -->
-<a class="case-proof lightbox-link" href="assets/proof-soneium.webp" target="_blank" rel="noopener" aria-label="Open proof screenshot full size"><img class="proof-img proof-soneium" src="assets/proof-soneium.webp" alt="Soneium Headliners invite message to Tobi" loading="lazy"></a>
-<a class="btn" href="https://x.com/ox_tobiiii/status/2129808019466969587" target="_blank" rel="noopener">View on X</a></article>
-<article class="panel case-card tilt">
-<div class="case-head"><img src="assets/logo-bestchange.webp" alt="BestChange logo" loading="lazy"><div><h3>BestChange</h3><p class="case-role">Creator</p></div></div>
-<!-- Case-study detail fields (what I did / results) go here when real content is provided. -->
-<a class="case-proof lightbox-link" href="assets/proof-bestchange.webp" target="_blank" rel="noopener" aria-label="Open proof screenshot full size"><img class="proof-img" src="assets/proof-bestchange.webp" alt="BestChange replying to Tobi on X" loading="lazy"></a>
-<a class="btn" href="https://x.com/ox_tobiiii/status/2132056668565606535" target="_blank" rel="noopener">View on X</a></article>
-<article class="panel case-card tilt">
-<div class="case-head"><img src="assets/logo-vistara.webp" alt="Vistara Labs logo" loading="lazy"><div><h3>Vistara Labs</h3><p class="case-role">Space Host</p></div></div>
-<!-- Case-study detail fields (what I did / results) go here when real content is provided. -->
-<a class="case-proof lightbox-link" href="assets/proof-vistara.webp" target="_blank" rel="noopener" aria-label="Open proof screenshot full size"><img class="proof-img" src="assets/proof-vistara.webp" alt="Vistara Labs X Space hosted by Tobi" loading="lazy"></a>
-<a class="btn" href="https://x.com/vistaralabs/status/2133587624170344690" target="_blank" rel="noopener">View on X</a></article></div>
-</div></section>
+<section class="alt"><div class="wrap">
+<div class="eyebrow reveal">Approach</div><h2 class="reveal">How I Approach Growth.</h2>
+<div class="steps" id="steps"></div></div></section>
 
-<section id="results" class="alt"><div class="wrap">
-  <p class="sec-eyebrow">Proof of growth</p><h2 class="sec-title">Results</h2><div class="title-line"></div>
-  <div class="analytics">
-    <div class="analytics-head"><h3>Last 3 months on <span>X</span></h3>
-    <p>Account overview for @ox_tobiiii on X, Sep 18 to Dec 16, 2026.</p></div>
-    <div class="analytics-grid">
-      <figure class="analytics-shot">
-        <a class="lightbox-link" href="assets/analytics.webp" target="_blank" rel="noopener" aria-label="Open analytics screenshot full size"><img src="assets/analytics.webp" alt="X analytics account overview for @ox_tobiiii over the last 3 months, showing 3.3M impressions and a 6.2% engagement rate" loading="lazy"></a>
-        <figcaption>X account overview, 3-month view. Tap the screenshot to see it full size.</figcaption>
-      </figure>
-      <div class="analytics-stats"><div class="analytics-stat tilt"><span>Impressions</span><b>3.3M <i>+326%</i></b></div><div class="analytics-stat tilt"><span>Engagement rate</span><b>6.2% <i>+39%</i></b></div><div class="analytics-stat tilt"><span>Engagements</span><b>211K <i>+495%</i></b></div><div class="analytics-stat tilt"><span>Profile visits</span><b>29.7K <i>+421%</i></b></div><div class="analytics-stat tilt"><span>Replies</span><b>60.9K <i>+475%</i></b></div><div class="analytics-stat tilt"><span>Likes</span><b>109.7K <i>+512%</i></b></div><div class="analytics-stat tilt"><span>Reposts</span><b>7K <i>+606%</i></b></div><div class="analytics-stat tilt"><span>Bookmarks</span><b>3.2K</b></div><div class="analytics-stat follower tilt"><span>Verified followers</span><b>9.8K / 17.9K</b></div><div class="analytics-stat follower tilt"><span>Active followers</span><b>15.1K / 17.9K</b></div></div>
-    </div>
-  </div>
-</div></section>
+<section><div class="wrap">
+<div class="eyebrow reveal">Ecosystems</div><h2 class="reveal">Exploring the Ecosystem.</h2>
+<p class="lead reveal">Explored and interested in — listed for context, not as official partnerships or endorsements.</p>
+<div class="eco reveal"><span>Soneium <small>· Contributed</small></span><span>Base <small>· Explored</small></span><span>Solana <small>· Explored</small></span><span>Sui <small>· Explored</small></span><span>Arbitrum <small>· Explored</small></span><span>Optimism <small>· Explored</small></span><span>Monad <small>· Interested</small></span><span>AI Agents</span><span>AI Tools</span><span>AI Infrastructure</span><span>AI Creator Ecosystem</span></div>
+<div style="margin-top:84px"><div class="eyebrow reveal">Social Proof</div><h2 class="reveal">Across the Community.</h2>
+<p class="lead reveal">Real campaign and community work, shown with its original proof.</p>
+<div class="cards3">
+<figure class="card reveal" style="margin:0"><img class="proofimg" style="margin:0" src="assets/proof-soneium.webp" alt="Soneium Headliners proof" loading="lazy"><figcaption class="muted" style="margin-top:14px">Soneium — Headliners creator program</figcaption></figure>
+<figure class="card reveal" style="margin:0"><img class="proofimg" style="margin:0" src="assets/proof-vistara.webp" alt="Vistara Labs X Space proof" loading="lazy"><figcaption class="muted" style="margin-top:14px">Vistara Labs — X Space hosting</figcaption></figure>
+<figure class="card reveal" style="margin:0"><img class="proofimg" style="margin:0" src="assets/proof-bestchange.webp" alt="BestChange creator proof" loading="lazy"><figcaption class="muted" style="margin-top:14px">BestChange — creator campaign (past, ended Nov 2026)</figcaption></figure>
+</div></div></div></section>
 
-<!-- Testimonials: remove the hidden attribute below when real testimonials are added. -->
-<section id="testimonials" hidden aria-hidden="true"><div class="wrap">
-  <p class="sec-eyebrow">Kind words</p><h2 class="sec-title">Testimonials</h2><div class="title-line"></div>
-  <div class="testi-grid"><article class="panel testi-card tilt"><blockquote></blockquote><div class="t-name"></div><div class="t-role"></div></article>
-<article class="panel testi-card tilt"><blockquote></blockquote><div class="t-name"></div><div class="t-role"></div></article>
-<article class="panel testi-card tilt"><blockquote></blockquote><div class="t-name"></div><div class="t-role"></div></article></div>
-</div></section>
-
-<section id="how-i-work" class="alt"><div class="wrap">
-  <p class="sec-eyebrow">The process</p><h2 class="sec-title">How I Work</h2><div class="title-line"></div>
-  <div class="steps"><article class="panel step-card tilt"><div class="step-num">1</div><h3>Creator matching</h3><p>Creators matched by niche, region and format.</p></article>
-<article class="panel step-card tilt"><div class="step-num">2</div><h3>Clear briefs</h3><p>Rules and timeline agreed before anyone posts.</p></article>
-<article class="panel step-card tilt"><div class="step-num">3</div><h3>Real content</h3><p>Posts built around real topics, no filler.</p></article>
-<article class="panel step-card tilt"><div class="step-num">4</div><h3>One point of contact</h3><p>You talk to me, I handle the creators, posting and reporting.</p></article></div>
-</div></section>
-
-<section id="pricing"><div class="wrap">
-  <p class="sec-eyebrow">Rates</p><h2 class="sec-title">Pricing</h2><div class="title-line"></div>
-  <div class="rates">
-    <h3>Sponsored Content</h3>
-    <div class="rate-grid">
-      <div class="rate tilt"><b>$400</b><span>Space host</span></div>
-      <div class="rate tilt"><b>$250</b><span>Long post</span></div>
-      <div class="rate tilt"><b>$200</b><span>Sponsored post</span></div>
-      <div class="rate tilt"><b>$150</b><span>Quote post</span></div>
-      <div class="rate tilt"><b>$30–$100</b><span>Repost</span></div>
-      <div class="rate tilt"><b>$270</b><span>Pinned, 3 days</span><small>Longer pin, higher price</small></div>
-    </div>
-    <div class="pricing-group panel campaign-panel tilt">
-      <h3>Creator Network Campaigns</h3>
-      <p>Campaigns run through my network of 200+ creators, with Asian, US and other regional profiles.</p>
-      <p>Pricing is not fixed. We talk first about your goals, the creators and the scope, and then agree on the budget.</p>
-    </div>
-    <p class="rates-note">Tell me your goals and budget on Telegram, and I will suggest the right creators and plan.</p>
-    <div class="rates-cta"><a class="btn solid" href="https://t.me/ox_tobiiii" target="_blank" rel="noopener">Message me on Telegram</a><a class="btn" href="#book-call">Book a call</a></div>
-  </div>
-</div></section>
-
-<section id="booking" class="alt"><div class="wrap">
-<div class="booking" id="book-call">
-    <div class="booking-head">
-      <p class="sec-eyebrow">Let&rsquo;s talk</p>
-      <h2 class="sec-title">Book a Call</h2><div class="title-line"></div>
-      <p class="booking-intro">Planning a creator campaign, need community management, or looking for long-term marketing support? Book a call and we can talk through your project directly.</p>
-      <p>On Google Meet · Asia time, GMT+6</p>
-      <p class="booking-availability"><b>Thursday, Friday &amp; Saturday only</b><span>· 12:00 PM to 12:00 AM</span></p>
-    </div>
-    <div class="panel booking-card">
-      <div class="booking-grid">
-        <div class="booking-cal">
-          <span class="booking-label">Pick a date <span>(Thu, Fri, Sat)</span></span>
-          <div class="cal-head">
-            <b id="calTitle"></b>
-            <div class="cal-nav">
-              <button type="button" id="calPrev" aria-label="Previous month"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
-              <button type="button" id="calNext" aria-label="Next month"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
-            </div>
-          </div>
-          <div class="cal-week" aria-hidden="true"><span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span class="open">Th</span><span class="open">Fr</span><span class="open">Sa</span></div>
-          <div class="cal-days" id="calDays"></div>
-        </div>
-        <div>
-          <span class="booking-label">Pick a time <span>(Asia, GMT+6)</span></span>
-          <div class="slot-grid" id="slotGrid"></div>
-          <div class="booking-fields">
-            <div>
-              <label class="booking-label" for="bookName">Your name <span class="req" aria-hidden="true">*</span></label>
-              <input id="bookName" type="text" autocomplete="name" placeholder="Name or project" required aria-required="true">
-            </div>
-            <div>
-              <label class="booking-label" for="bookTopic">Topic <span class="req" aria-hidden="true">*</span></label>
-              <input id="bookTopic" type="text" placeholder="What do you want to talk about?" required aria-required="true">
-            </div>
-            <div>
-              <label class="booking-label" for="bookLength">Call length</label>
-              <select id="bookLength">
-                <option value="30" selected>30 minutes</option>
-                <option value="50">50 minutes</option>
-              </select>
-            </div>
-          </div>
-        </div>
-      </div>
-      <p class="booking-summary" id="bookSummary" role="status" aria-live="polite"></p>
-      <div class="booking-actions">
-        <a class="btn solid" id="bookCalendar" target="_blank" rel="noopener" aria-disabled="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
-          Confirm in Google Calendar
-        </a>
-      </div>
-      <p class="booking-note">Google Meet only. Tobi shares the Meet link after confirming your slot.</p>
-    </div>
-  </div>
-
-</div></section>
+<section id="contact" class="contact"><div class="wrap">
+<div class="eyebrow reveal">Contact</div><h2 class="reveal">Have a Project in Mind?</h2>
+<p class="lead reveal" style="margin:auto">Whether you're building in Web3 or AI, looking for creator partnerships, marketing support, or long-term collaboration, let's connect.</p>
+<div class="cta reveal" style="justify-content:center;margin-top:32px">
+<a class="btn primary" href="https://t.me/ox_tobiiii" target="_blank" rel="noopener">Connect on Telegram</a>
+<a class="btn ghost" href="https://x.com/ox_tobiiii" target="_blank" rel="noopener">Follow on X</a>
+<a class="btn ghost" href="mailto:oxtobiiii@gmail.com">oxtobiiii@gmail.com</a>
+</div></div></section>
 </main>
-
-<footer id="contact">
-  <div class="foot-lead">
-    <h2>Have a project in <span>mind?</span></h2>
-    <p>For deals, hiring or sponsorships, message me on Telegram, send me an email, or book a call.</p>
-  </div>
-  <div class="contact-btns">
-    <a class="btn solid" href="https://t.me/ox_tobiiii" target="_blank" rel="noopener">Message on Telegram</a>
-    <a class="btn" href="mailto:oxtobiiii@gmail.com">Email me · oxtobiiii@gmail.com</a>
-    <a class="btn" href="https://x.com/ox_tobiiii" target="_blank" rel="noopener">DM on X</a>
-    <a class="btn" href="#book-call">Book a call</a>
-  </div>
-  <nav class="foot-icons" id="footIcons" aria-label="Contact Tobi"></nav>
-  <p class="copy">© 2026 Tobi · Asia, GMT+6</p>
-</footer>
-<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot full size">
-  <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close full-size screenshot">&times;</button>
-  <img id="lightboxImg" src="" alt="">
-</div>
+<footer><div class="wrap"><div class="foot">
+<div><div class="logo">TOBI<span>.</span></div><div>Web3 &amp; AI Growth Marketer</div></div>
+<div class="socials" style="margin:0"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#cases">Work</a><a href="#contact">Contact</a></div>
+<div class="socials" style="margin:0"><a href="https://x.com/ox_tobiiii" target="_blank" rel="noopener">X</a><a href="https://t.me/ox_tobiiii" target="_blank" rel="noopener">Telegram</a><a href="https://www.linkedin.com/in/tobi-95a3b2430" target="_blank" rel="noopener">LinkedIn</a></div>
+</div><p>© <span id="year"></span> Tobi. All rights reserved. · Asia, GMT+6 · <a href="#home">Back to top ↑</a></p></div></footer>
 <script>
-(function(){
-  var ICONS={
-    x:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>',
-    tg:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>',
-    ml:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>'
-  };
-  var CONTACTS=[
-    {k:"x", label:"Tobi on X, @ox_tobiiii", href:"https://x.com/ox_tobiiii"},
-    {k:"tg", label:"Message Tobi on Telegram, @ox_tobiiii", href:"https://t.me/ox_tobiiii"},
-    {k:"ml", label:"Email oxtobiiii@gmail.com", href:"mailto:oxtobiiii@gmail.com"}
-  ];
-  function contactEl(c){
-    var el=document.createElement("a");
-    el.setAttribute("aria-label",c.label); el.title=c.label;
-    el.href=c.href; if(c.href.indexOf("http")===0){el.target="_blank"; el.rel="noopener";}
-    el.innerHTML=ICONS[c.k]; return el;
-  }
-  var heroBox=document.getElementById("heroIcons");
-  if(heroBox) CONTACTS.forEach(function(c){ heroBox.appendChild(contactEl(c)); });
-  var footBox=document.getElementById("footIcons");
-  if(footBox) CONTACTS.forEach(function(c){ footBox.appendChild(contactEl(c)); });
-
-  
-
-  /* book a call: calendar slots (GMT+6 internally), Google Calendar request */
-  var MONTHS=["January","February","March","April","May","June","July","August","September","October","November","December"];
-  var DAYNAMES=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
-  var SLOT_HOURS=[12,13,14,15,16,17,18,19,20,21,22,23];
-  var BOOKABLE_DAYS=[4,5,6]; /* Thursday, Friday, Saturday */
-  function pad(n){ return (n<10?"0":"")+n; }
-  function asiaNow(){
-    try{
-      var parts=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Dhaka",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(new Date());
-      var o={}; parts.forEach(function(p){ o[p.type]=parseInt(p.value,10); });
-      return {y:o.year,m:o.month-1,d:o.day,hour:o.hour%24,minute:o.minute};
-    }catch(e){
-      var d=new Date(Date.now()+6*3600000);
-      return {y:d.getUTCFullYear(),m:d.getUTCMonth(),d:d.getUTCDate(),hour:d.getUTCHours(),minute:d.getUTCMinutes()};
-    }
-  }
-  var nowD=asiaNow();
-  function dateKey(y,m,d){ return y+"-"+pad(m+1)+"-"+pad(d); }
-  var todayKey=dateKey(nowD.y,nowD.m,nowD.d);
-  function weekdayOf(y,m,d){ return new Date(Date.UTC(y,m,d)).getUTCDay(); }
-  function isBookable(y,m,d){ return BOOKABLE_DAYS.indexOf(weekdayOf(y,m,d))>-1; }
-  function hasFutureSlot(y,m,d){
-    if(dateKey(y,m,d)!==todayKey) return true;
-    return SLOT_HOURS.some(function(h){ return h*60>nowD.hour*60+nowD.minute; });
-  }
-  var sel=null;
-  for(var off=0;off<21&&!sel;off++){
-    var cand=new Date(Date.UTC(nowD.y,nowD.m,nowD.d+off));
-    var cy=cand.getUTCFullYear(), cm=cand.getUTCMonth(), cd=cand.getUTCDate();
-    if(isBookable(cy,cm,cd)&&hasFutureSlot(cy,cm,cd)) sel={y:cy,m:cm,d:cd};
-  }
-  if(!sel) sel={y:nowD.y,m:nowD.m,d:nowD.d};
-  var viewY=sel.y, viewM=sel.m, selHour=null;
-  var calTitle=document.getElementById("calTitle"), calDays=document.getElementById("calDays");
-  var calPrev=document.getElementById("calPrev"), calNext=document.getElementById("calNext");
-  var slotGrid=document.getElementById("slotGrid"), bookSummary=document.getElementById("bookSummary");
-  var nameEl=document.getElementById("bookName"), topicEl=document.getElementById("bookTopic"), lengthEl=document.getElementById("bookLength");
-  var calBtn=document.getElementById("bookCalendar");
-
-  function fmtTime(h){ return ((h%12)||12)+":00 "+(h>=12?"PM":"AM"); }
-  function selLabel(){
-    var wd=new Date(Date.UTC(sel.y,sel.m,sel.d)).getUTCDay();
-    return DAYNAMES[wd]+", "+MONTHS[sel.m]+" "+sel.d+", "+sel.y;
-  }
-  function slotPast(h){
-    return dateKey(sel.y,sel.m,sel.d)===todayKey && h*60<=nowD.hour*60+nowD.minute;
-  }
-  function renderCalendar(){
-    calTitle.textContent=MONTHS[viewM]+" "+viewY;
-    calPrev.disabled=(viewY<nowD.y)||(viewY===nowD.y&&viewM<=nowD.m);
-    var ahead=(viewY-nowD.y)*12+(viewM-nowD.m);
-    calNext.disabled=ahead>=6;
-    calDays.innerHTML="";
-    var first=new Date(Date.UTC(viewY,viewM,1)).getUTCDay();
-    var total=new Date(Date.UTC(viewY,viewM+1,0)).getUTCDate();
-    for(var i=0;i<first;i++){
-      var blank=document.createElement("span"); blank.className="cal-blank"; calDays.appendChild(blank);
-    }
-    for(var d=1;d<=total;d++){
-      (function(day){
-        var k=dateKey(viewY,viewM,day);
-        var b=document.createElement("button");
-        b.type="button"; b.className="cal-day"; b.textContent=day;
-        var open=isBookable(viewY,viewM,day);
-        if(open) b.classList.add("bookable");
-        b.setAttribute("aria-label",DAYNAMES[weekdayOf(viewY,viewM,day)]+", "+MONTHS[viewM]+" "+day+", "+viewY+(open?"":" (calls Thursday to Saturday only)"));
-        if(k<todayKey||!open||!hasFutureSlot(viewY,viewM,day)) b.disabled=true;
-        if(k===todayKey) b.classList.add("today");
-        if(k===dateKey(sel.y,sel.m,sel.d)){ b.classList.add("selected"); b.setAttribute("aria-pressed","true"); }
-        b.addEventListener("click",function(){
-          sel={y:viewY,m:viewM,d:day};
-          if(selHour!==null&&slotPast(selHour)) selHour=null;
-          renderCalendar(); renderSlots(); updateBooking();
-        });
-        calDays.appendChild(b);
-      })(d);
-    }
-  }
-  function renderSlots(){
-    slotGrid.innerHTML="";
-    SLOT_HOURS.forEach(function(h){
-      var b=document.createElement("button");
-      b.type="button"; b.className="slot"; b.textContent=fmtTime(h);
-      b.setAttribute("aria-label",fmtTime(h)+" Asia, GMT+6");
-      if(slotPast(h)) b.disabled=true;
-      if(h===selHour){ b.classList.add("selected"); b.setAttribute("aria-pressed","true"); }
-      b.addEventListener("click",function(){ selHour=h; renderSlots(); updateBooking(); });
-      slotGrid.appendChild(b);
-    });
-  }
-  function setAction(el,href){
-    if(href){ el.setAttribute("href",href); el.setAttribute("aria-disabled","false"); }
-    else { el.removeAttribute("href"); el.setAttribute("aria-disabled","true"); }
-  }
-  function calStamp(ms){
-    var d=new Date(ms);
-    return d.getUTCFullYear()+pad(d.getUTCMonth()+1)+pad(d.getUTCDate())+"T"+pad(d.getUTCHours())+pad(d.getUTCMinutes())+"00Z";
-  }
-  function updateBooking(){
-    var name=nameEl.value.trim(), topic=topicEl.value.trim();
-    var missing=[];
-    if(!sel) missing.push("a date");
-    if(selHour===null) missing.push("a time");
-    if(!name) missing.push("your name");
-    if(!topic) missing.push("a topic");
-    if(missing.length){
-      var needed=missing.length>1 ? missing.slice(0,-1).join(", ")+" and "+missing[missing.length-1] : missing[0];
-      var picked=sel ? selLabel()+(selHour!==null ? " · "+fmtTime(selHour)+" Asia, GMT+6" : "") : "";
-      bookSummary.innerHTML=(picked ? "<b>"+picked+"</b> · " : "")+"still needed: "+needed;
-      setAction(calBtn,null);
-      return;
-    }
-    var length=parseInt(lengthEl.value,10)||30;
-    var when=selLabel()+" at "+fmtTime(selHour)+" (Asia, GMT+6)";
-    bookSummary.innerHTML="<b>"+selLabel()+" · "+fmtTime(selHour)+" Asia, GMT+6</b> · "+length+" minutes · Google Meet";
-    var extra="\nName: "+name+"\nTopic: "+topic;
-    /* GMT+6 all year, so UTC is the picked hour minus 6 */
-    var startMs=Date.UTC(sel.y,sel.m,sel.d,selHour-6,0,0);
-    var details="Google Meet call with Tobi (@ox_tobiiii).\n\nRequested slot: "+when+", "+length+" minutes."+extra+"\n\nPlease add Google Meet to this event, or Tobi will share the Meet link after confirming.";
-    setAction(calBtn,"https://calendar.google.com/calendar/render?action=TEMPLATE"
-      +"&text="+encodeURIComponent("Call with Tobi (@ox_tobiiii)")
-      +"&dates="+calStamp(startMs)+"/"+calStamp(startMs+length*60000)
-      +"&details="+encodeURIComponent(details)
-      +"&location="+encodeURIComponent("Google Meet")
-      +"&add="+encodeURIComponent("oxtobiiii@gmail.com"));
-  }
-  calPrev.addEventListener("click",function(){ viewM--; if(viewM<0){viewM=11;viewY--;} renderCalendar(); });
-  calNext.addEventListener("click",function(){ viewM++; if(viewM>11){viewM=0;viewY++;} renderCalendar(); });
-  [nameEl,topicEl,lengthEl].forEach(function(el){
-    el.addEventListener("input",updateBooking);
-    el.addEventListener("change",updateBooking);
-  });
-  renderCalendar(); renderSlots(); updateBooking();
-
-  /* calm scroll reveal: subtle tilt to flat, staggered within a row */
-  (function(){
-    setTimeout(function(){ var i=document.querySelector(".intro"); if(i) i.remove(); },1250);
-    if(window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    document.documentElement.classList.add("js-anim");
-    var els=[].slice.call(document.querySelectorAll(".sec-eyebrow,.sec-title,.title-line,.panel,.rate,.analytics-stat,.analytics-shot,.analytics-head,.booking-head,.rates-cta,.rates-note,.contact-ctas"));
-    els.forEach(function(el){
-      el.classList.add("r3d");
-      var sibs=el.parentElement?[].slice.call(el.parentElement.children).filter(function(c){return c.classList&&c.classList.contains("r3d");}):[];
-      var i=sibs.indexOf(el);
-      el.style.setProperty("--rd",((i>0?Math.min(i,5):0)*0.07)+"s");
-    });
-    if(!("IntersectionObserver" in window)){ els.forEach(function(el){el.classList.add("inview");}); return; }
-    var io=new IntersectionObserver(function(entries){
-      entries.forEach(function(en){
-        if(en.isIntersecting){ en.target.classList.add("inview"); io.unobserve(en.target); }
-      });
-    },{threshold:.12,rootMargin:"0px 0px -6% 0px"});
-    els.forEach(function(el){ io.observe(el); });
-    /* safety: never leave anything hidden */
-    setTimeout(function(){ els.forEach(function(el){
-      var r=el.getBoundingClientRect();
-      if(r.top<window.innerHeight) el.classList.add("inview");
-    }); },2600);
-  })();
-})();
-</script>
-<script>
-/* 14. pointer tilt + glare (fine pointers only, reduced-motion safe) */
-(function(){
-  if(window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  if(!window.matchMedia("(pointer: fine)").matches) return;
-  document.querySelectorAll(".service-card,.case-card,.testi-card,.step-card,.why-card").forEach(function(card){
-    card.addEventListener("pointermove",function(e){
-      var r=card.getBoundingClientRect();
-      var px=(e.clientX-r.left)/r.width, py=(e.clientY-r.top)/r.height;
-      card.style.setProperty("--mry",((px-.5)*5).toFixed(2)+"deg");
-      card.style.setProperty("--mrx",((.5-py)*5).toFixed(2)+"deg");
-      card.style.setProperty("--gx",(px*100)+"%");
-      card.style.setProperty("--gy",(py*100)+"%");
-    });
-    card.addEventListener("pointerleave",function(){
-      card.style.setProperty("--mrx","0deg"); card.style.setProperty("--mry","0deg");
-    });
-  });
-})();
-</script>
-
-
-<script>
-/* v3: mobile menu, active nav, count-up, hero parallax, lightbox, process line */
-(function(){
-  var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  /* mobile menu */
-  var btn=document.getElementById("menuBtn"), menu=document.getElementById("mobileMenu");
-  if(btn&&menu){
-    var closeTimer=null;
-    function openMenu(){
-      clearTimeout(closeTimer); menu.hidden=false;
-      requestAnimationFrame(function(){ menu.classList.add("open"); });
-      btn.setAttribute("aria-expanded","true"); btn.setAttribute("aria-label","Close menu");
-      document.body.classList.add("menu-open");
-      var first=menu.querySelector("a"); if(first) first.focus({preventScroll:true});
-    }
-    function closeMenu(returnFocus){
-      menu.classList.remove("open");
-      btn.setAttribute("aria-expanded","false"); btn.setAttribute("aria-label","Open menu");
-      document.body.classList.remove("menu-open");
-      closeTimer=setTimeout(function(){ menu.hidden=true; },reduced?0:360);
-      if(returnFocus) btn.focus({preventScroll:true});
-    }
-    btn.addEventListener("click",function(){
-      if(btn.getAttribute("aria-expanded")==="true") closeMenu(true); else openMenu();
-    });
-    menu.querySelectorAll("a").forEach(function(a){ a.addEventListener("click",function(){ closeMenu(false); }); });
-    document.addEventListener("keydown",function(e){
-      if(e.key==="Escape"&&btn.getAttribute("aria-expanded")==="true") closeMenu(true);
-    });
-    window.addEventListener("resize",function(){
-      if(window.innerWidth>680&&btn.getAttribute("aria-expanded")==="true") closeMenu(false);
-    });
-  }
-  /* active nav highlight */
-  var navLinks={};
-  document.querySelectorAll(".top-links a").forEach(function(a){ navLinks[a.getAttribute("href").slice(1)]=a; });
-  if("IntersectionObserver" in window){
-    var navIO=new IntersectionObserver(function(entries){
-      entries.forEach(function(en){
-        if(en.isIntersecting){
-          Object.keys(navLinks).forEach(function(k){ navLinks[k].classList.toggle("active",k===en.target.id); });
-        }
-      });
-    },{rootMargin:"-38% 0px -55% 0px"});
-    ["about","services","results","pricing","contact"].forEach(function(id){
-      var el=document.getElementById(id); if(el) navIO.observe(el);
-    });
-    /* process line draw */
-    var steps=document.querySelector(".steps");
-    if(steps){
-      var stepIO=new IntersectionObserver(function(entries){
-        entries.forEach(function(en){ if(en.isIntersecting){ steps.classList.add("inview"); stepIO.disconnect(); } });
-      },{threshold:.25});
-      stepIO.observe(steps);
-    }
-  }
-  window.addEventListener("scroll",function(){
-    if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4&&navLinks.contact){
-      Object.keys(navLinks).forEach(function(k){ navLinks[k].classList.toggle("active",k==="contact"); });
-    }
-  },{passive:true});
-  /* count-up hero numbers */
-  var counters=[].slice.call(document.querySelectorAll("[data-count]"));
-  function setFinal(el){
-    var dec=parseInt(el.getAttribute("data-decimals")||"0",10);
-    el.textContent=parseFloat(el.getAttribute("data-count")).toFixed(dec)+(el.getAttribute("data-suffix")||"");
-  }
-  if(reduced||!("IntersectionObserver" in window)){ counters.forEach(setFinal); }
-  else{
-    var cIO=new IntersectionObserver(function(entries){
-      entries.forEach(function(en){
-        if(!en.isIntersecting) return;
-        cIO.unobserve(en.target);
-        var el=en.target, end=parseFloat(el.getAttribute("data-count")),
-            start=parseFloat(el.getAttribute("data-start")||"0"),
-            dec=parseInt(el.getAttribute("data-decimals")||"0",10),
-            suf=el.getAttribute("data-suffix")||"", t0=null, dur=1100;
-        function tick(t){
-          if(!t0) t0=t;
-          var p=Math.min(1,(t-t0)/dur), e=1-Math.pow(1-p,3);
-          el.textContent=(start+(end-start)*e).toFixed(dec)+suf;
-          if(p<1) requestAnimationFrame(tick); else setFinal(el);
-        }
-        requestAnimationFrame(tick);
-      });
-    },{threshold:.4});
-    counters.forEach(function(el){ cIO.observe(el); });
-  }
-  /* hero mouse parallax (desktop, fine pointer) */
-  var hero=document.querySelector(".hero");
-  if(hero&&!reduced&&window.matchMedia("(pointer: fine)").matches){
-    hero.addEventListener("pointermove",function(e){
-      var r=hero.getBoundingClientRect();
-      hero.style.setProperty("--px",(((e.clientX-r.left)/r.width-.5)*2).toFixed(3));
-      hero.style.setProperty("--py",(((e.clientY-r.top)/r.height-.5)*2).toFixed(3));
-    });
-    hero.addEventListener("pointerleave",function(){
-      hero.style.setProperty("--px","0"); hero.style.setProperty("--py","0");
-    });
-  }
-  /* pause background animation when tab hidden */
-  document.addEventListener("visibilitychange",function(){
-    document.body.classList.toggle("tab-hidden",document.hidden);
-  });
-  /* lightbox full-size screenshots */
-  var lb=document.getElementById("lightbox"), lbImg=document.getElementById("lightboxImg"),
-      lbClose=document.getElementById("lightboxClose"), lastFocus=null;
-  if(lb&&lbImg&&lbClose){
-    function closeLB(){
-      lb.classList.remove("open");
-      setTimeout(function(){ lb.hidden=true; lbImg.src=""; },reduced?0:300);
-      document.body.classList.remove("menu-open");
-      if(lastFocus) lastFocus.focus({preventScroll:true});
-    }
-    document.querySelectorAll(".lightbox-link").forEach(function(a){
-      a.addEventListener("click",function(e){
-        e.preventDefault(); lastFocus=a;
-        var img=a.querySelector("img");
-        lbImg.src=a.getAttribute("href"); lbImg.alt=img?img.alt:"";
-        lb.hidden=false;
-        requestAnimationFrame(function(){ lb.classList.add("open"); });
-        document.body.classList.add("menu-open");
-        lbClose.focus({preventScroll:true});
-      });
-    });
-    lbClose.addEventListener("click",closeLB);
-    lb.addEventListener("click",function(e){ if(e.target===lb) closeLB(); });
-    document.addEventListener("keydown",function(e){
-      if(e.key==="Escape"&&!lb.hidden) closeLB();
-    });
-  }
-})();
-</script>
-<script>
-/* v3: pointer tilt for remaining cards (rates, analytics, campaign panel) */
-(function(){
-  if(window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  if(!window.matchMedia("(pointer: fine)").matches) return;
-  document.querySelectorAll(".rate.tilt,.analytics-stat.tilt,.campaign-panel.tilt").forEach(function(card){
-    card.addEventListener("pointermove",function(e){
-      var r=card.getBoundingClientRect();
-      var px=(e.clientX-r.left)/r.width, py=(e.clientY-r.top)/r.height;
-      card.style.setProperty("--mry",((px-.5)*4).toFixed(2)+"deg");
-      card.style.setProperty("--mrx",((.5-py)*4).toFixed(2)+"deg");
-      card.style.setProperty("--gx",(px*100)+"%");
-      card.style.setProperty("--gy",(py*100)+"%");
-    });
-    card.addEventListener("pointerleave",function(){
-      card.style.setProperty("--mrx","0deg"); card.style.setProperty("--mry","0deg");
-    });
-  });
-})();
-</script>
-
-<script>
-/* v4 hero 3D: dark glass torus, lazy Three.js, static fallback otherwise */
-(function(){
-  var stage=document.getElementById("hero3d");
-  if(!stage) return;
-  var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var lowPower=(navigator.hardwareConcurrency&&navigator.hardwareConcurrency<=2)||(navigator.deviceMemory&&navigator.deviceMemory<=2);
-  function webglOK(){
-    try{ var c=document.createElement("canvas");
-      return !!(window.WebGLRenderingContext&&(c.getContext("webgl2")||c.getContext("webgl")));
-    }catch(e){ return false; }
-  }
-  if(lowPower||!webglOK()) return; /* static fallback image stays */
-  function load(){
-    import("https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js")
-      .catch(function(){ return import(new URL("assets/three.module.min.js",document.baseURI).href); })
-      .then(function(THREE){ init(THREE); })
-      .catch(function(){ /* fallback image stays */ });
-  }
-  if("requestIdleCallback" in window) requestIdleCallback(load,{timeout:2500});
-  else window.addEventListener("load",function(){ setTimeout(load,350); });
-
-  function init(THREE){
-    var renderer;
-    try{
-      renderer=new THREE.WebGLRenderer({antialias:true,alpha:true,powerPreference:"low-power"});
-    }catch(e){ return; }
-    var mobile=window.innerWidth<680;
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,mobile?1.5:1.75));
-    renderer.shadowMap.enabled=true;
-    renderer.shadowMap.type=THREE.PCFSoftShadowMap;
-    renderer.toneMapping=THREE.ACESFilmicToneMapping;
-    renderer.toneMappingExposure=1.4;
-    renderer.domElement.setAttribute("aria-hidden","true");
-    stage.appendChild(renderer.domElement);
-
-    var scene=new THREE.Scene();
-    var camera=new THREE.PerspectiveCamera(38,1,0.1,50);
-    camera.position.set(0,0.15,5.35);
-
-    var torus=new THREE.Mesh(
-      new THREE.TorusGeometry(1.18,0.44,72,180),
-      new THREE.MeshPhysicalMaterial({
-        color:0x333338, metalness:0.35, roughness:0.2,
-        clearcoat:1, clearcoatRoughness:0.12,
-        reflectivity:0.7, envMapIntensity:0.9
-      })
-    );
-    torus.castShadow=true;
-    torus.rotation.set(0.55,-0.35,0.12);
-    scene.add(torus);
-
-    var ground=new THREE.Mesh(
-      new THREE.PlaneGeometry(9,9),
-      new THREE.ShadowMaterial({opacity:0.22})
-    );
-    ground.rotation.x=-Math.PI/2; ground.position.y=-2.05; ground.receiveShadow=true;
-    scene.add(ground);
-
-    scene.add(new THREE.AmbientLight(0xffffff,0.85));
-    var key=new THREE.DirectionalLight(0xffffff,3.6);
-    key.position.set(3.5,4.5,4); key.castShadow=true;
-    key.shadow.mapSize.set(1024,1024);
-    key.shadow.radius=6; key.shadow.bias=-0.0004;
-    scene.add(key);
-    var fill=new THREE.DirectionalLight(0xdfe6ff,1.5);
-    fill.position.set(-4,1.5,3); scene.add(fill);
-    var rim=new THREE.PointLight(0xff2222,16,16,2);
-    rim.position.set(-3.2,-1.4,-2.6); scene.add(rim);
-    var front=new THREE.PointLight(0xffffff,10,18,2);
-    front.position.set(-2.4,2.2,4.5); scene.add(front);
-    var top=new THREE.PointLight(0xffffff,22,18,2);
-    top.position.set(0.5,3.6,2.4); scene.add(top);
-
-    function resize(){
-      var w=stage.clientWidth||300, h=stage.clientHeight||w;
-      renderer.setSize(w,h,false);
-      camera.aspect=w/h; camera.updateProjectionMatrix();
-    }
-    resize();
-    if("ResizeObserver" in window) new ResizeObserver(resize).observe(stage);
-    else window.addEventListener("resize",resize);
-
-    var targetRX=0,targetRY=0,curRX=0,curRY=0,scrollP=0;
-    if(window.matchMedia("(pointer: fine)").matches&&!reduced){
-      window.addEventListener("pointermove",function(e){
-        targetRY=((e.clientX/window.innerWidth)-0.5)*0.45;
-        targetRX=((e.clientY/window.innerHeight)-0.5)*0.3;
-      },{passive:true});
-    }
-    window.addEventListener("scroll",function(){
-      scrollP=Math.min(1,(window.scrollY||0)/Math.max(1,window.innerHeight));
-    },{passive:true});
-
-    var visible=true,heroVisible=true,raf=null,last=performance.now(),spin=0;
-    function frame(now){
-      raf=requestAnimationFrame(frame);
-      var dt=Math.min(0.05,(now-last)/1000); last=now;
-      spin+=dt*(Math.PI*2/25); /* one full rotation ~25s */
-      curRX+=(targetRX-curRX)*0.045;
-      curRY+=(targetRY-curRY)*0.045;
-      torus.rotation.y=-0.35+spin+curRY+scrollP*0.5;
-      torus.rotation.x=0.55+Math.sin(spin*0.6)*0.14+curRX+scrollP*0.22;
-      torus.position.y=Math.sin(now/2400)*0.07-scrollP*0.35;
-      renderer.render(scene,camera);
-    }
-    function play(){
-      if(reduced){ renderer.render(scene,camera); stage.classList.add("webgl-on"); return; }
-      if(raf===null&&visible&&heroVisible){ last=performance.now(); raf=requestAnimationFrame(frame); }
-    }
-    function pause(){
-      if(raf!==null){ cancelAnimationFrame(raf); raf=null; }
-    }
-    document.addEventListener("visibilitychange",function(){
-      visible=!document.hidden;
-      if(visible) play(); else pause();
-    });
-    if("IntersectionObserver" in window){
-      new IntersectionObserver(function(en){
-        heroVisible=en[0].isIntersecting;
-        if(heroVisible) play(); else pause();
-      },{threshold:0.02}).observe(stage);
-    }
-    renderer.render(scene,camera);
-    stage.classList.add("webgl-on");
-    play();
-  }
-})();
-</script>
-
-<script>
-/* v5 colourless text animation: words rise with a small 3D tilt and fade in,
-   staggered line by line. No colour, gradient, shimmer or cursor effects. */
-(function(){
-  var reduced=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if(reduced) return;
-  var sel=[
-    ".sec-title",".about-text p",".why-card h3",".why-card li",
-    ".service-card h3",".service-card p",".service-card li",
-    ".analytics-head h3",".analytics-head p",".analytics-shot figcaption",
-    ".step-card h3",".step-card p",
-    ".rates > h3",".campaign-panel h3",".campaign-panel p",".rates-note",
-    ".booking-head .booking-intro",".booking-head > p:not(.booking-intro)",".booking-note",
-    ".foot-lead h2",".foot-lead p","footer .copy"
-  ].join(",");
-  var blocks=[].slice.call(document.querySelectorAll(sel)).filter(function(el){
-    return !el.closest("[hidden]") && el.textContent.trim();
-  });
-  if(!blocks.length) return;
-  document.documentElement.classList.add("txt-anim");
-  function splitWords(node){
-    [].slice.call(node.childNodes).forEach(function(child){
-      if(child.nodeType===3){
-        var frag=document.createDocumentFragment();
-        child.textContent.split(/(\s+)/).forEach(function(part){
-          if(!part) return;
-          if(/^\s+$/.test(part)){ frag.appendChild(document.createTextNode(part)); }
-          else{
-            var s=document.createElement("span");
-            s.className="tw"; s.setAttribute("aria-hidden","true"); s.textContent=part;
-            frag.appendChild(s);
-          }
-        });
-        node.replaceChild(frag,child);
-      }else if(child.nodeType===1 && child.tagName!=="BR"){
-        splitWords(child);
-      }
-    });
-  }
-  blocks.forEach(function(el){
-    el.setAttribute("aria-label",el.textContent.replace(/\s+/g," ").trim());
-    splitWords(el);
-    /* stagger by visual line: group words by offsetTop */
-    var words=[].slice.call(el.querySelectorAll(".tw"));
-    var line=-1,lastTop=null,inLine=0;
-    words.forEach(function(w){
-      var top=w.offsetTop;
-      if(lastTop===null||Math.abs(top-lastTop)>4){ line++; lastTop=top; inLine=0; }
-      var delay=Math.min(line*0.09+inLine*0.014,0.65);
-      w.style.setProperty("--d",delay.toFixed(3)+"s");
-      inLine++;
-    });
-  });
-  function show(el){ el.classList.add("txt-in"); }
-  if(!("IntersectionObserver" in window)){ blocks.forEach(show); return; }
-  var io=new IntersectionObserver(function(entries){
-    entries.forEach(function(en){
-      if(en.isIntersecting){ show(en.target); io.unobserve(en.target); }
-    });
-  },{threshold:0.15,rootMargin:"0px 0px -6% 0px"});
-  blocks.forEach(function(el){ io.observe(el); });
-  /* safety: never leave text hidden */
-  setTimeout(function(){ blocks.forEach(show); },6000);
-})();
-</script>
-</body>
-</html>
+const services=[
+["🚀","Growth Marketing","Helping projects build awareness, reach relevant audiences, and develop structured growth initiatives.",["Marketing Strategy","Project Positioning","Growth Campaigns","Audience Development"]],
+["🎯","Creator & KOL Partnerships","Connecting projects with relevant creators and coordinating collaborations that support campaign objectives.",["Creator Sourcing","KOL Outreach","Influencer Campaigns","Partnership Coordination"]],
+["💬","Community Management","Building active communities through engagement, communication, and community-focused initiatives.",["Discord Management","Community Engagement","X Spaces","Community Campaigns"]],
+["✍️","Content Marketing","Creating and coordinating content strategies that help projects communicate their value.",["X Content Strategy","Threads & Long-form Content","Video Campaigns","Project Storytelling"]],
+["🤖","AI Marketing","Exploring AI-driven marketing opportunities and connecting AI products with creators and audiences.",["AI Creator Campaigns","AI Content Production","AI Tools Research","AI Ecosystem Content"]],
+["🤝","Strategic Partnerships","Building relationships and identifying collaboration opportunities across Web3 and AI ecosystems.",["Project Outreach","Brand Collaborations","Creator Network Coordination","Partnership Development"]]];
+document.getElementById('serviceCards').innerHTML=services.map(s=>`<article class="card reveal"><div class="icon">${s[0]}</div><h3>${s[1]}</h3><p class="muted">${s[2]}</p><ul>${s[3].map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
+const steps=[["UNDERSTAND","Understand the project's goals, audience, positioning, and requirements."],["STRATEGIZE","Develop a suitable marketing and creator collaboration strategy."],["CONNECT","Identify relevant creators, communities, and potential partners."],["EXECUTE","Coordinate campaigns, communication, content, and deliverables."],["EVALUATE","Review campaign performance, identify improvements, and report outcomes."]];
+document.getElementById('steps').innerHTML=steps.map((s,i)=>`<article class="card step reveal"><b class="num">STEP 0${i+1}</b><h3 style="margin-top:10px">${s[0]}</h3><p class="muted">${s[1]}</p></article>`).join('');
+document.getElementById('year').textContent=new Date().getFullYear();
+const burger=document.getElementById('burger'),menu=document.getElementById('menu');
+burger.onclick=()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o)};
+menu.querySelectorAll('a').forEach(a=>a.onclick=()=>menu.classList.remove('open'));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+setTimeout(()=>document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in')),3500);
+const secs=[...document.querySelectorAll('section[id]')],navLinks=[...menu.querySelectorAll('a')];
+addEventListener('scroll',()=>{let cur='home';secs.forEach(s=>{if(scrollY>=s.offsetTop-160)cur=s.id});navLinks.forEach(a=>a.classList.toggle('active',a.hash==='#'+cur))},{passive:true});
+</script></body></html>
